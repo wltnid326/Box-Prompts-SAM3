@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.nii.gz
+raw_datasets/
+nnUNet_data/
+Medical-SAM3/
+MedSAM3/
+figures/

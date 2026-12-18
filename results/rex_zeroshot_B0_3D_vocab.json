@@ -1,0 +1,948 @@
+{
+ "summary": {
+  "run_tag": "B0_3D_vocab",
+  "split": "val",
+  "n_findings": 115,
+  "n_cases": 50,
+  "n_oom": 0,
+  "dice_pct": 11.98878309558781,
+  "iou_pct": 7.805666998129691,
+  "nonempty": 86,
+  "config": {
+   "ckpt": "checkpoint_3D_checkpoint8.pt",
+   "split": "val",
+   "limit": null,
+   "prompt_mode": "vocab",
+   "vocab_text": "Lung lesions",
+   "hu_window": "lung",
+   "threshold": 0.3,
+   "num_stages": 8,
+   "stage_stride": 1,
+   "protocol": "window",
+   "img_size": 504,
+   "run_tag": "B0_3D_vocab"
+  }
+ },
+ "per_finding": [
+  {
+   "case": "train_12991_a_1",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.42719881744271987,
+   "iou": 0.2716165413533835,
+   "n_frames": 8
+  },
+  {
+   "case": "train_12991_a_1",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.02007226013649137,
+   "iou": 0.01013787510137875,
+   "n_frames": 8
+  },
+  {
+   "case": "train_12991_a_1",
+   "finding_idx": 2,
+   "query_text": "Lung lesions",
+   "dice": 0.10493985154850269,
+   "iou": 0.055375472717450025,
+   "n_frames": 8
+  },
+  {
+   "case": "train_12991_a_1",
+   "finding_idx": 3,
+   "query_text": "Lung lesions",
+   "dice": 0.7592346449877901,
+   "iou": 0.6119083208769307,
+   "n_frames": 8
+  },
+  {
+   "case": "train_12991_a_1",
+   "finding_idx": 4,
+   "query_text": "Lung lesions",
+   "dice": 0.4684400360685302,
+   "iou": 0.30585811009714453,
+   "n_frames": 8
+  },
+  {
+   "case": "train_12994_a_1",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.0,
+   "iou": 0.0,
+   "n_frames": 8
+  },
+  {
+   "case": "train_12994_a_1",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.0,
+   "iou": 0.0,
+   "n_frames": 8
+  },
+  {
+   "case": "train_12994_a_1",
+   "finding_idx": 2,
+   "query_text": "Lung lesions",
+   "dice": 0.30451460607848924,
+   "iou": 0.17960320222763662,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13013_a_1",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.006911253997180483,
+   "iou": 0.0034676097645130683,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13013_a_1",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.0,
+   "iou": 0.0,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13013_a_1",
+   "finding_idx": 2,
+   "query_text": "Lung lesions",
+   "dice": 0.0,
+   "iou": 0.0,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13013_a_1",
+   "finding_idx": 3,
+   "query_text": "Lung lesions",
+   "dice": 0.12339331619537275,
+   "iou": 0.06575342465753424,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13020_a_2",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.4217283950617284,
+   "iou": 0.2672090112640801,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13020_a_2",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.016052237790776764,
+   "iou": 0.008091058694459682,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13035_a_1",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.4780701754385965,
+   "iou": 0.31412103746397696,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13035_a_1",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.0,
+   "iou": 0.0,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13035_a_1",
+   "finding_idx": 2,
+   "query_text": "Lung lesions",
+   "dice": 0.003850032083600697,
+   "iou": 0.001928728875826598,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13075_a_2",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.02830095195312242,
+   "iou": 0.014353586051155592,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13076_a_1",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.020404749958186988,
+   "iou": 0.010307536329841162,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13076_a_1",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.03605504793121254,
+   "iou": 0.01835848193872885,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13076_a_1",
+   "finding_idx": 2,
+   "query_text": "Lung lesions",
+   "dice": 0.043838285435947394,
+   "iou": 0.022410358565737053,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13082_a_1",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.027343268875477274,
+   "iou": 0.013861138861138862,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13082_a_1",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.44979954680146417,
+   "iou": 0.29015573171417325,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13082_a_1",
+   "finding_idx": 2,
+   "query_text": "Lung lesions",
+   "dice": 0.02967149417167079,
+   "iou": 0.015059160989602008,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13082_a_1",
+   "finding_idx": 3,
+   "query_text": "Lung lesions",
+   "dice": 0.0,
+   "iou": 0.0,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13092_a_2",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.09610082709728239,
+   "iou": 0.050475796441870086,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13092_a_2",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.11866859623733719,
+   "iou": 0.06307692307692307,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13092_a_2",
+   "finding_idx": 2,
+   "query_text": "Lung lesions",
+   "dice": 0.03451251078515962,
+   "iou": 0.01755926251097454,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13098_a_2",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.03946374622356495,
+   "iou": 0.020129057112587886,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13098_a_2",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.03910456219892321,
+   "iou": 0.019942196531791908,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13102_a_1",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.018410041841004185,
+   "iou": 0.009290540540540541,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13102_a_1",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.36923076923076925,
+   "iou": 0.22641509433962265,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13111_a_2",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.0,
+   "iou": 0.0,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13113_a_1",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.0,
+   "iou": 0.0,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13119_c_1",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.048145357112953195,
+   "iou": 0.024666466475054695,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13119_c_1",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.022488881429890074,
+   "iou": 0.011372316048544513,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13119_c_1",
+   "finding_idx": 2,
+   "query_text": "Lung lesions",
+   "dice": 0.17879997465627573,
+   "iou": 0.09817701085443918,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13119_c_1",
+   "finding_idx": 3,
+   "query_text": "Lung lesions",
+   "dice": 0.007779858809969745,
+   "iou": 0.0039051200462829044,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13141_a_1",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.49850125806804507,
+   "iou": 0.3320024480517588,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13148_a_2",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.041139918577244486,
+   "iou": 0.02100196893458762,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13148_a_2",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.0,
+   "iou": 0.0,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13155_a_2",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.06601067698683903,
+   "iou": 0.03413187249865175,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13155_a_2",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.0,
+   "iou": 0.0,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13155_a_2",
+   "finding_idx": 2,
+   "query_text": "Lung lesions",
+   "dice": 0.0,
+   "iou": 0.0,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13166_a_2",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.08266890474192194,
+   "iou": 0.043116655723353034,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13166_a_2",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.0,
+   "iou": 0.0,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13166_a_2",
+   "finding_idx": 2,
+   "query_text": "Lung lesions",
+   "dice": 0.05356017643352237,
+   "iou": 0.02751699579151829,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13177_a_2",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.055947136563876655,
+   "iou": 0.02877860865624292,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13177_a_2",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.0,
+   "iou": 0.0,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13189_a_1",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.07647881190841795,
+   "iou": 0.03975979697124951,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13189_a_1",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.0,
+   "iou": 0.0,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13189_a_1",
+   "finding_idx": 2,
+   "query_text": "Lung lesions",
+   "dice": 0.023065943477019697,
+   "iou": 0.011667533067637036,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13249_b_2",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.05040894675346353,
+   "iou": 0.025856164383561645,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13249_b_2",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.005201783468617812,
+   "iou": 0.00260767401209273,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13252_b_2",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.5007989043597352,
+   "iou": 0.3340438489646772,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13252_b_2",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.17658889782783588,
+   "iou": 0.09684535627619678,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13252_b_2",
+   "finding_idx": 2,
+   "query_text": "Lung lesions",
+   "dice": 0.13234741195638552,
+   "iou": 0.07086297141323313,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13252_b_2",
+   "finding_idx": 3,
+   "query_text": "Lung lesions",
+   "dice": 0.1578720096726833,
+   "iou": 0.0857008907641819,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13252_b_2",
+   "finding_idx": 4,
+   "query_text": "Lung lesions",
+   "dice": 0.015151515151515152,
+   "iou": 0.007633587786259542,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13256_b_2",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.15639140581345662,
+   "iou": 0.08482896332041744,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13256_b_2",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.14608920491273433,
+   "iou": 0.07880055788005579,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13278_b_2",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.019393566261351393,
+   "iou": 0.009791731426795151,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13278_b_2",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.3800846545663247,
+   "iou": 0.2346324180690877,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13284_a_2",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.5401606958181963,
+   "iou": 0.37001380512969556,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13284_a_2",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.006035946873892697,
+   "iou": 0.003027109172018236,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13288_a_2",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.10132912225292802,
+   "iou": 0.0533684502356529,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13292_a_2",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.0,
+   "iou": 0.0,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13292_a_2",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.042405168129865826,
+   "iou": 0.021661871721103402,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13292_a_2",
+   "finding_idx": 2,
+   "query_text": "Lung lesions",
+   "dice": 0.0005205622071837585,
+   "iou": 0.0002603488674824265,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13301_a_2",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.004416310908287944,
+   "iou": 0.0022130421953378576,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13301_a_2",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.0027917364600781687,
+   "iou": 0.0013978194017332962,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13301_a_2",
+   "finding_idx": 2,
+   "query_text": "Lung lesions",
+   "dice": 0.0,
+   "iou": 0.0,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13316_a_2",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.1020223362511319,
+   "iou": 0.05375318066157761,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13316_a_2",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.7838939857288482,
+   "iou": 0.644593461860855,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13339_a_1",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.008038854463238989,
+   "iou": 0.004035648225996301,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13339_a_1",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.0,
+   "iou": 0.0,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13398_a_1",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.003418996092575894,
+   "iou": 0.0017124254342221637,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13398_a_1",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.14084507042253522,
+   "iou": 0.07575757575757576,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13398_a_1",
+   "finding_idx": 2,
+   "query_text": "Lung lesions",
+   "dice": 0.0,
+   "iou": 0.0,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13398_a_1",
+   "finding_idx": 3,
+   "query_text": "Lung lesions",
+   "dice": 0.021133525456292025,
+   "iou": 0.010679611650485437,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13417_d_1",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.0,
+   "iou": 0.0,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13417_d_1",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.0,
+   "iou": 0.0,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13426_a_2",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.10114192495921696,
+   "iou": 0.05326460481099656,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13426_a_2",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.0,
+   "iou": 0.0,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13430_a_2",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.011659289646982618,
+   "iou": 0.005863828863068737,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13431_a_1",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.7077244258872651,
+   "iou": 0.5476575121163166,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13440_a_1",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.012726188108967985,
+   "iou": 0.00640384230538323,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13444_a_2",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.0,
+   "iou": 0.0,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13447_a_1",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.03349616189811584,
+   "iou": 0.017033356990773598,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13471_a_1",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.02673472301541976,
+   "iou": 0.013548468787873306,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13479_e_1",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.08856145792943002,
+   "iou": 0.04633235962349887,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13479_e_1",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.22267829656233967,
+   "iou": 0.12528868360277137,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13479_e_1",
+   "finding_idx": 2,
+   "query_text": "Lung lesions",
+   "dice": 0.05583301318990908,
+   "iou": 0.028718218943485706,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13479_j_1",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.1768205128205128,
+   "iou": 0.09698469846984699,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13479_j_1",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.26454763678503435,
+   "iou": 0.15243727940475055,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13481_a_2",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.5825697847858513,
+   "iou": 0.41100420926037284,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13481_a_2",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.24468980130249177,
+   "iou": 0.13939974910648772,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13481_a_2",
+   "finding_idx": 2,
+   "query_text": "Lung lesions",
+   "dice": 0.0,
+   "iou": 0.0,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13492_b_2",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.0,
+   "iou": 0.0,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13492_b_2",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.0,
+   "iou": 0.0,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13492_b_2",
+   "finding_idx": 2,
+   "query_text": "Lung lesions",
+   "dice": 0.24708269913749364,
+   "iou": 0.14095513748191027,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13492_b_2",
+   "finding_idx": 3,
+   "query_text": "Lung lesions",
+   "dice": 0.17144522405792553,
+   "iou": 0.09375996076989089,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13497_a_1",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.0,
+   "iou": 0.0,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13572_a_2",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.019882055602358888,
+   "iou": 0.010040844111640572,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13572_a_2",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.5705785123966942,
+   "iou": 0.39916743755781686,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13577_a_2",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.10348656451254719,
+   "iou": 0.054566744730679156,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13583_d_2",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.0,
+   "iou": 0.0,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13583_d_2",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.06692945056713057,
+   "iou": 0.034623387432376196,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13583_d_2",
+   "finding_idx": 2,
+   "query_text": "Lung lesions",
+   "dice": 0.8249268039520969,
+   "iou": 0.7020216329727837,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13591_a_1",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.013310745401742497,
+   "iou": 0.006699963454744792,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13591_a_1",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.09908323720478417,
+   "iou": 0.052123922069626315,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13624_a_2",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.0,
+   "iou": 0.0,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13624_a_2",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.0002913187026607108,
+   "iou": 0.00014568057106783858,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13631_a_1",
+   "finding_idx": 0,
+   "query_text": "Lung lesions",
+   "dice": 0.003663195352975038,
+   "iou": 0.0018349585823634266,
+   "n_frames": 8
+  },
+  {
+   "case": "train_13631_a_1",
+   "finding_idx": 1,
+   "query_text": "Lung lesions",
+   "dice": 0.0,
+   "iou": 0.0,
+   "n_frames": 8
+  }
+ ]
+}

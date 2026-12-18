@@ -1,0 +1,326 @@
+--- a/sam3/model/act_ckpt_utils.py
++++ b/sam3/model/act_ckpt_utils.py
+@@ -45,6 +45,13 @@
+ 
+     @wraps(module)
+     def act_ckpt_wrapper(
++        # Keep the non-reentrant default here: some callers (e.g. decoder.py's
++        # tracker-memory-conditioned layer) pass kwargs like obj_roi_memory_feat/
++        # obj_roi_memory_mask that reentrant-mode checkpoint() rejects outright
++        # ("Unexpected keyword arguments") -- verified empirically. The two frozen-
++        # backbone call sites that actually hit the non-reentrant CheckpointError
++        # (text_encoder_ve.py, vitdet.py) are patched individually instead of via
++        # this shared default. See project notes.
+         *args, act_ckpt_enable: bool = True, use_reentrant: bool = False, **kwargs
+     ):
+         if act_ckpt_enable:
+--- a/sam3/model/decoder.py
++++ b/sam3/model/decoder.py
+@@ -380,15 +380,22 @@
+                 deltas_x = torch.cat([deltas_x, deltas_x_log], dim=-1)
+                 deltas_y = torch.cat([deltas_y, deltas_y_log], dim=-1)
+ 
+-        if self.training:
+-            assert self.use_act_checkpoint, "activation ckpt not enabled in decoder"
++        # Activation checkpointing disabled here too (see the identical fix a few lines
++        # down at the layer-loop's activation_ckpt_wrapper(layer) call, and docs/
++        # project notes): _get_rpb_matrix lazily fills self.compilable_cord_cache
++        # (decoder.py:274,335-336) on its first call and reuses it afterwards -- a mutable
++        # instance-attribute side effect. On the very first forward of a freshly started
++        # process the cache is empty during the original forward (computes+stores it) but
++        # already populated during checkpoint's recompute (skips that computation),
++        # producing a different op sequence and the same recompute-mismatch CheckpointError
++        # every time -- confirmed via torch.utils.checkpoint's debug=True dump.
+         deltas_x = activation_ckpt_wrapper(self.boxRPB_embed_x)(
+             x=deltas_x,
+-            act_ckpt_enable=self.training and self.use_act_checkpoint,
++            act_ckpt_enable=False,
+         )  # bs, num_queries, W, n_heads
+         deltas_y = activation_ckpt_wrapper(self.boxRPB_embed_y)(
+             x=deltas_y,
+-            act_ckpt_enable=self.training and self.use_act_checkpoint,
++            act_ckpt_enable=False,
+         )  # bs, num_queries, H, n_heads
+ 
+         if not torch.compiler.is_dynamo_compiling():
+@@ -522,10 +529,16 @@
+                     (spatial_shapes[0, 0], spatial_shapes[0, 1]),
+                 )
+                 memory_mask = memory_mask.flatten(0, 1)  # (bs*n_heads, nq, H*W)
+-            if self.training:
+-                assert (
+-                    self.use_act_checkpoint
+-                ), "Activation checkpointing not enabled in the decoder"
++            # Activation checkpointing disabled for this call: the debug-mode dump of a
++            # CheckpointError (project notes) showed the recomputed tensor
++            # list shifted by exactly one slot relative to what was saved -- consistent
++            # with this layer's ROI memory bank (obj_roi_memory_feat/obj_roi_memory_mask
++            # below) taking a different internal branch on recompute than on the original
++            # forward, since our 2-frame training datapoints process frame 0 (no tracker
++            # memory yet) and frame 1 (real propagated memory) in the same forward pass,
++            # and the memory bank is mutable shared state rather than a pure function of
++            # this call's explicit arguments. GPU memory has ample headroom (~6GB used of
++            # ~15GB+ free) so checkpointing isn't needed here for memory reasons.
+             output, presence_out = activation_ckpt_wrapper(layer)(
+                 tgt=output,
+                 tgt_query_pos=query_pos,
+@@ -545,7 +558,7 @@
+                 dac_use_selfatt_ln=self.dac_use_selfatt_ln,
+                 presence_token=presence_out,
+                 **(decoder_extra_kwargs or {}),
+-                act_ckpt_enable=self.training and self.use_act_checkpoint,
++                act_ckpt_enable=False,
+                 # ROI memory bank
+                 obj_roi_memory_feat=obj_roi_memory_feat,
+                 obj_roi_memory_mask=obj_roi_memory_mask,
+--- a/sam3/model/encoder.py
++++ b/sam3/model/encoder.py
+@@ -436,13 +436,13 @@
+             layer_kwargs["tgt"] = output
+             layer_kwargs["tgt_key_padding_mask"] = key_padding_masks_flatten
+ 
+-            if self.training:
+-                assert self.use_act_checkpoint, "activation ckpt not enabled in encoder"
++            # Activation checkpointing disabled model-wide (project notes,
++            # model_builder.py's use_act_checkpoint=False for this encoder).
+             if encoder_extra_kwargs is not None:
+                 layer_kwargs.update(encoder_extra_kwargs)
+             output = activation_ckpt_wrapper(layer)(
+                 **layer_kwargs,
+-                act_ckpt_enable=self.training and self.use_act_checkpoint,
++                act_ckpt_enable=False,
+             )
+         # return as seq first
+         return (
+--- a/sam3/model/maskformer_segmentation.py
++++ b/sam3/model/maskformer_segmentation.py
+@@ -127,8 +127,13 @@
+ 
+             backbone_visual_feats[-1] = encoder_visual_embed
+             if self.act_ckpt:
++                # use_reentrant=True: see text_encoder_ve.py's identical fix -- the
++                # non-reentrant recompute-verification crashed with a shape-mismatch
++                # CheckpointError during Full hybrid fine-tuning (project notes
++                # 8.9/12); reentrant mode skips that verification. Patched preventively
++                # here too (same checkpoint() call pattern as the two confirmed sites).
+                 pixel_embed = checkpoint.checkpoint(
+-                    self.pixel_decoder, backbone_visual_feats, use_reentrant=False
++                    self.pixel_decoder, backbone_visual_feats, use_reentrant=True
+                 )
+             else:
+                 pixel_embed = self.pixel_decoder(backbone_visual_feats)
+--- a/sam3/model/sam3_image.py
++++ b/sam3/model/sam3_image.py
+@@ -49,7 +49,9 @@
+         dot_prod_scoring=None,
+         use_instance_query: bool = True,
+         multimask_output: bool = True,
+-        use_act_checkpoint_seg_head: bool = True,
++        # Disabled by default (project notes: activation checkpointing
++        # disabled model-wide after repeated CheckpointError crashes in other submodules).
++        use_act_checkpoint_seg_head: bool = False,
+         interactivity_in_encoder: bool = True,
+         matcher=None,
+         use_dot_prod_scoring=True,
+--- a/sam3/model/text_encoder_ve.py
++++ b/sam3/model/text_encoder_ve.py
+@@ -136,7 +136,13 @@
+                 and not torch.jit.is_scripting()
+                 and self.training
+             ):
+-                x = checkpoint(r, x, None, None, attn_mask, use_reentrant=False)
++                # use_reentrant=True: the non-reentrant mode's forward/backward recompute
++                # metadata-match check was observed to fail non-deterministically during
++                # Full hybrid fine-tuning (torch.utils.checkpoint.CheckpointError at the
++                # first backward step of an epoch, tensors differing only in shape --
++                # verified via a real training run, project notes). Reentrant
++                # mode skips that verification and does not hit this failure mode.
++                x = checkpoint(r, x, None, None, attn_mask, use_reentrant=True)
+             else:
+                 x = r(
+                     x,
+--- a/sam3/model/vitdet.py
++++ b/sam3/model/vitdet.py
+@@ -835,7 +835,11 @@
+         outputs = []
+         for i, blk in enumerate(self.blocks):
+             if self.use_act_checkpoint and self.training:
+-                x = checkpoint.checkpoint(blk, x, use_reentrant=False)
++                # use_reentrant=True: see text_encoder_ve.py's identical fix -- the
++                # non-reentrant recompute-verification crashed with a shape-mismatch
++                # CheckpointError during Full hybrid fine-tuning (project notes
++                # 8.9/12); reentrant mode skips that verification.
++                x = checkpoint.checkpoint(blk, x, use_reentrant=True)
+             else:
+                 x = blk(x)
+             if (i == self.full_attn_ids[-1]) or (
+--- a/sam3/model_builder.py
++++ b/sam3/model_builder.py
+@@ -67,10 +67,28 @@
+     )
+ 
+ 
++# Input resolution the model is CONSTRUCTED for. It is baked into five places below
++# (ViT RoPE freqs_cis, decoder box-RPB grid, tracker sam_image_embedding_size, memory
++# encoder interpol_size, sine position encoding) and the repo originally hardcoded 1008
++# in all of them. But MedSAM3's published 3D checkpoint (checkpoint_3D_checkpoint8.pt)
++# was trained at 504: rebuilding at 504 matches all 1465 keys with zero shape mismatch,
++# at 1008 four RoPE buffers mismatch (project notes). `freqs_cis` is a
++# buffer computed once at construction and never recomputed in forward, so running that
++# checkpoint at 1008 silently feeds the ViT 4x the tokens it was trained on.
++# build_sam3_video_model(img_size=...) sets this. Default 1008 keeps the 2D-track
++# configs (checkpoint_2D / facebook sam3 base, both 1008) behaving exactly as before.
++_IMG_SIZE = 1008
++
++
++def _feat_size():
++    """ViT patch grid side (patch_size=14). The memory encoder needs feat*16."""
++    return _IMG_SIZE // 14
++
++
+ def _create_vit_backbone(compile_mode=None):
+     """Create ViT backbone for visual feature extraction."""
+     return ViT(
+-        img_size=1008,
++        img_size=_IMG_SIZE,
+         pretrain_img_size=336,
+         patch_size=14,
+         embed_dim=1024,
+@@ -144,7 +162,14 @@
+         d_model=256,
+         num_feature_levels=1,
+         frozen=False,
+-        use_act_checkpoint=True,
++        # Activation checkpointing disabled model-wide (this + _create_transformer_decoder
++        # below + vitdet/text_encoder_ve/sam3_image defaults): repeatedly confirmed via
++        # torch.utils.checkpoint debug=True dumps to trigger CheckpointError on this repo's
++        # own submodules (decoder.py's boxRPB coord cache, ROI memory bank branch, and now
++        # this encoder) whenever a checkpointed forward's op sequence isn't reproducible on
++        # recompute. Not needed for memory here (Full hybrid fine-tune peaks ~9GB of ~24GB).
++        # See project notes.
++        use_act_checkpoint=False,
+         add_pooled_text_to_img_feat=False,
+         pool_text_with_mask=True,
+     )
+@@ -180,9 +205,9 @@
+         frozen=False,
+         interaction_layer=None,
+         dac_use_selfatt_ln=True,
+-        resolution=1008,
++        resolution=_IMG_SIZE,
+         stride=14,
+-        use_act_checkpoint=True,
++        use_act_checkpoint=False,  # see the encoder's use_act_checkpoint comment above
+         presence_token=True,
+     )
+     return decoder
+@@ -223,7 +248,7 @@
+         aux_masks=False,
+         presence_head=False,
+         dot_product_scorer=None,
+-        act_ckpt=True,
++        act_ckpt=False,  # see encoder's use_act_checkpoint comment above
+         cross_attend_prompt=cross_attend_prompt,
+         pixel_decoder=pixel_decoder,
+     )
+@@ -279,7 +304,7 @@
+         d_model=256,
+         num_layers=3,
+         layer=geo_layer,
+-        use_act_ckpt=True,
++        use_act_ckpt=False,  # see encoder's use_act_checkpoint comment above
+         add_cls=True,
+         add_post_encode_proj=True,
+     )
+@@ -336,12 +361,13 @@
+         normalize=True,
+         scale=None,
+         temperature=10000,
+-        precompute_resolution=1008,
++        precompute_resolution=_IMG_SIZE,
+     )
+ 
+     # Mask processing components
+     mask_downsampler = SimpleMaskDownSampler(
+-        kernel_size=3, stride=2, padding=1, interpol_size=[1152, 1152]
++        kernel_size=3, stride=2, padding=1,
++        interpol_size=[_feat_size() * 16, _feat_size() * 16]
+     )
+ 
+     cx_block_layer = CXBlock(
+@@ -448,7 +474,7 @@
+         backbone = SAM3VLBackbone(scalp=1, visual=vision_backbone, text=None)
+     # Create the Tracker module
+     model = Sam3TrackerPredictor(
+-        image_size=1008,
++        image_size=_IMG_SIZE,
+         num_maskmem=7,
+         backbone=backbone,
+         backbone_stride=14,
+@@ -501,7 +527,7 @@
+ ) -> Sam3DualViTDetNeck:
+     """Create SAM3 visual backbone with ViT and neck."""
+     # Position encoding
+-    position_encoding = _create_position_encoding(precompute_resolution=1008)
++    position_encoding = _create_position_encoding(precompute_resolution=_IMG_SIZE)
+     # ViT backbone
+     vit_backbone: ViT = _create_vit_backbone(compile_mode=compile_mode)
+     vit_neck: Sam3DualViTDetNeck = _create_vit_neck(
+@@ -739,6 +765,7 @@
+     training_mode=True,
+     freeze_vision_backbone=False,
+     nan_fallback_checkpoint_path: Optional[str] = None,
++    img_size: int = 1008,
+ ) -> Sam3VideoInferenceWithInstanceInteractivity:
+     """
+     Build SAM3 dense tracking model.
+@@ -754,6 +781,8 @@
+     Returns:
+         Sam3VideoInferenceWithInstanceInteractivity: The instantiated dense tracking model
+     """
++    global _IMG_SIZE
++    _IMG_SIZE = img_size
+     if bpe_path is None:
+         bpe_path = os.path.join(
+             os.path.dirname(__file__), "..", "assets", "bpe_simple_vocab_16e6.txt.gz"
+@@ -824,7 +853,7 @@
+             recondition_every_nth_frame=16,
+             masklet_confirmation_enable=False,
+             decrease_trk_keep_alive_for_empty_masklets=False,
+-            image_size=1008,
++            image_size=_IMG_SIZE,
+             image_mean=(0.5, 0.5, 0.5),
+             image_std=(0.5, 0.5, 0.5),
+             compile_model=compile,
+@@ -851,7 +880,7 @@
+             recondition_every_nth_frame=0,
+             masklet_confirmation_enable=False,
+             decrease_trk_keep_alive_for_empty_masklets=False,
+-            image_size=1008,
++            image_size=_IMG_SIZE,
+             image_mean=(0.5, 0.5, 0.5),
+             image_std=(0.5, 0.5, 0.5),
+             compile_model=compile,
+--- a/sam3/perflib/masks_ops.py
++++ b/sam3/perflib/masks_ops.py
+@@ -62,8 +62,17 @@
+     pred_flat = pred_masks.view(N, 1, H * W)
+     gt_flat = gt_masks.view(1, M, H * W)
+ 
+-    # Compute intersection and union: (N, M)
+-    intersection = (pred_flat & gt_flat).sum(dim=2).float()
+-    union = (pred_flat | gt_flat).sum(dim=2).float()
++    # LOCAL PATCH: the (N, M, H*W) bool intermediate asked for
++    # 99 GiB when a collapsed fine-tuned detector emitted ~1000 candidates. Process rows in
++    # chunks so the intermediate stays <= ~2^31 elements. Integer counts -> bit-identical
++    # to the unchunked result (verified against the original on random masks).
++    rows = max(1, (1 << 31) // max(1, M * H * W))
++    inter_chunks, union_chunks = [], []
++    for i in range(0, N, rows):
++        p = pred_flat[i:i + rows]
++        inter_chunks.append((p & gt_flat).sum(dim=2))
++        union_chunks.append((p | gt_flat).sum(dim=2))
++    intersection = torch.cat(inter_chunks, 0).float() if inter_chunks else pred_flat.new_zeros((0, M)).float()
++    union = torch.cat(union_chunks, 0).float() if union_chunks else pred_flat.new_zeros((0, M)).float()
+     ious = intersection / union.clamp(min=1)
+     return ious  # shape: (N, M)

@@ -1,0 +1,6570 @@
+{
+ "summary": {
+  "run_tag": "B0_MnMs_oraclebox_medsam3v1",
+  "n_cases": 272,
+  "dice_pct": 43.20547612005464,
+  "by_structure": {
+   "Right ventricle cavity": [
+    27.346270840566785,
+    272
+   ],
+   "Myocardium": [
+    51.911874893562505,
+    272
+   ],
+   "Left ventricle cavity": [
+    50.358282626034644,
+    272
+   ]
+  },
+  "n_oom": 0,
+  "config": {
+   "ckpt": "medsam3v1_merged_sam3.pt",
+   "limit": null,
+   "threshold": 0.85,
+   "img_size": 1008,
+   "num_stages": 8,
+   "stage_stride": 1,
+   "protocol": "window",
+   "box_source": "oracle",
+   "nnunet_pred_dir": "pred",
+   "pct": [
+    1.0,
+    99.0
+   ],
+   "run_tag": "B0_MnMs_oraclebox_medsam3v1",
+   "source": "mnms",
+   "calibrate_thresholds": null
+  }
+ },
+ "per_case": [
+  {
+   "case": "A1K2P5_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "A1K2P5_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6884597366092343,
+   "iou": 0.5249245912049532
+  },
+  {
+   "case": "A1K2P5_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5910574875798439,
+   "iou": 0.41950433205722343
+  },
+  {
+   "case": "A1K2P5_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.004560539120874646,
+   "iou": 0.0022854810733598614
+  },
+  {
+   "case": "A1K2P5_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4584395151461431,
+   "iou": 0.297386654400138
+  },
+  {
+   "case": "A1K2P5_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6656572568317148,
+   "iou": 0.4988652729891328
+  },
+  {
+   "case": "A2H5K9_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "A2H5K9_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5394224478988193,
+   "iou": 0.3693213325939513
+  },
+  {
+   "case": "A2H5K9_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.1736599944944748,
+   "iou": 0.09508634425735325
+  },
+  {
+   "case": "A2H5K9_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.5470933482392398,
+   "iou": 0.37655092815235164
+  },
+  {
+   "case": "A2H5K9_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.3369974179269642,
+   "iou": 0.2026439535090054
+  },
+  {
+   "case": "A2H5K9_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.4838555680930475,
+   "iou": 0.3191355374266495
+  },
+  {
+   "case": "A2L1N6_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.35077252562337463,
+   "iou": 0.21268898988962062
+  },
+  {
+   "case": "A2L1N6_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.3425307322287547,
+   "iou": 0.20665887379579992
+  },
+  {
+   "case": "A2L1N6_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6691600034390852,
+   "iou": 0.5028102590606628
+  },
+  {
+   "case": "A2L1N6_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.034309805916987714,
+   "iou": 0.01745433030101324
+  },
+  {
+   "case": "A2L1N6_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5302614737611995,
+   "iou": 0.3607862652401095
+  },
+  {
+   "case": "A2L1N6_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.7856043768165498,
+   "iou": 0.6469097564409404
+  },
+  {
+   "case": "A3H5R1_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.8236525379382522,
+   "iou": 0.7001779359430605
+  },
+  {
+   "case": "A3H5R1_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.8157200388834884,
+   "iou": 0.6887898686679175
+  },
+  {
+   "case": "A3H5R1_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.33687524596615503,
+   "iou": 0.2025556081400852
+  },
+  {
+   "case": "A3H5R1_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.5472707813057438,
+   "iou": 0.37671905697445973
+  },
+  {
+   "case": "A3H5R1_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6193133773042448,
+   "iou": 0.4485546300832925
+  },
+  {
+   "case": "A3H5R1_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6145736434108527,
+   "iou": 0.44359892569382275
+  },
+  {
+   "case": "A3P9V7_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.043381180223285486,
+   "iou": 0.022171503097489404
+  },
+  {
+   "case": "A3P9V7_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6158107328332372,
+   "iou": 0.4448891112222778
+  },
+  {
+   "case": "A3P9V7_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6943620178041543,
+   "iou": 0.5318181818181819
+  },
+  {
+   "case": "A3P9V7_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.001454898157129001,
+   "iou": 0.0007279786459597186
+  },
+  {
+   "case": "A3P9V7_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.46483744523864423,
+   "iou": 0.30279363172123763
+  },
+  {
+   "case": "A3P9V7_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.7346551360472474,
+   "iou": 0.580596766127688
+  },
+  {
+   "case": "A4A8V9_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.5179274077887692,
+   "iou": 0.34946156518286936
+  },
+  {
+   "case": "A4A8V9_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.42927268633190724,
+   "iou": 0.27329548712655544
+  },
+  {
+   "case": "A4A8V9_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5353086056684925,
+   "iou": 0.3654753538801325
+  },
+  {
+   "case": "A4A8V9_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.1969249883522286,
+   "iou": 0.10921619293712317
+  },
+  {
+   "case": "A4A8V9_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.7257977930211751,
+   "iou": 0.5696095871173111
+  },
+  {
+   "case": "A4A8V9_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.1712994350282486,
+   "iou": 0.09367276322293623
+  },
+  {
+   "case": "A4B9O6_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.4752808988764045,
+   "iou": 0.31171702284450997
+  },
+  {
+   "case": "A4B9O6_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5287559203365398,
+   "iou": 0.3593937455010797
+  },
+  {
+   "case": "A4B9O6_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.7038356391351173,
+   "iou": 0.543014188930078
+  },
+  {
+   "case": "A4B9O6_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "A4B9O6_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.7187418598593384,
+   "iou": 0.5609656925031766
+  },
+  {
+   "case": "A4B9O6_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.271405330997372,
+   "iou": 0.1570092375409029
+  },
+  {
+   "case": "A4K8R4_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "A4K8R4_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4135964092014214,
+   "iou": 0.2607132331270262
+  },
+  {
+   "case": "A4K8R4_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.394436646676024,
+   "iou": 0.2456686905935086
+  },
+  {
+   "case": "A4K8R4_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.5444539135256127,
+   "iou": 0.37405474040632053
+  },
+  {
+   "case": "A4K8R4_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.29182167658730157,
+   "iou": 0.17083794624221854
+  },
+  {
+   "case": "A4K8R4_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5576181953571009,
+   "iou": 0.3865954170817861
+  },
+  {
+   "case": "A4R4T0_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.2693974556130295,
+   "iou": 0.15566685515792875
+  },
+  {
+   "case": "A4R4T0_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5325020441537204,
+   "iou": 0.3628639086223708
+  },
+  {
+   "case": "A4R4T0_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6214521298834023,
+   "iou": 0.4508019948780159
+  },
+  {
+   "case": "A4R4T0_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.29555724803249556,
+   "iou": 0.17340403348327327
+  },
+  {
+   "case": "A4R4T0_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.42355656479172094,
+   "iou": 0.268678568055162
+  },
+  {
+   "case": "A4R4T0_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5863704224115219,
+   "iou": 0.41479778840777787
+  },
+  {
+   "case": "A5D0G0_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.014707885060601934,
+   "iou": 0.0074084236520784745
+  },
+  {
+   "case": "A5D0G0_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6614187812557881,
+   "iou": 0.49411927494119273
+  },
+  {
+   "case": "A5D0G0_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.49315599889165973,
+   "iou": 0.32727740796587107
+  },
+  {
+   "case": "A5D0G0_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.13390688961354333,
+   "iou": 0.07175788221296847
+  },
+  {
+   "case": "A5D0G0_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.7549085080806731,
+   "iou": 0.6063076593005793
+  },
+  {
+   "case": "A5D0G0_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.23126444371079563,
+   "iou": 0.13075128324778348
+  },
+  {
+   "case": "A5H1Q2_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.6474666666666666,
+   "iou": 0.47870662460567825
+  },
+  {
+   "case": "A5H1Q2_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.2252866104261302,
+   "iou": 0.12694253153757085
+  },
+  {
+   "case": "A5H1Q2_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5739194273653299,
+   "iou": 0.40244530244530247
+  },
+  {
+   "case": "A5H1Q2_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.2476408854396331,
+   "iou": 0.14131857070961248
+  },
+  {
+   "case": "A5H1Q2_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.3966038191926517,
+   "iou": 0.24735235367278482
+  },
+  {
+   "case": "A5H1Q2_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.3656177829099307,
+   "iou": 0.2237039653801996
+  },
+  {
+   "case": "A5P5W0_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "A5P5W0_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.7420864614973159,
+   "iou": 0.5899343943627748
+  },
+  {
+   "case": "A5P5W0_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.3686053357295572,
+   "iou": 0.2259449192782526
+  },
+  {
+   "case": "A5P5W0_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.006309148264984227,
+   "iou": 0.0031645569620253164
+  },
+  {
+   "case": "A5P5W0_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.42794922847187655,
+   "iou": 0.27222354151824585
+  },
+  {
+   "case": "A5P5W0_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.9069483803852638,
+   "iou": 0.8297397525516065
+  },
+  {
+   "case": "A5Q1W8_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.20053700957800666,
+   "iou": 0.11144269742995858
+  },
+  {
+   "case": "A5Q1W8_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5823169628316022,
+   "iou": 0.4107525783723068
+  },
+  {
+   "case": "A5Q1W8_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.4520922236207902,
+   "iou": 0.2920666402221341
+  },
+  {
+   "case": "A5Q1W8_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.30791983272986895,
+   "iou": 0.1819770946353225
+  },
+  {
+   "case": "A5Q1W8_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6516802734004177,
+   "iou": 0.48332770079981974
+  },
+  {
+   "case": "A5Q1W8_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6324238654373796,
+   "iou": 0.46244143156215733
+  },
+  {
+   "case": "A6A8H0_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "A6A8H0_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.49513044909604675,
+   "iou": 0.32901885003828346
+  },
+  {
+   "case": "A6A8H0_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.16988354663899458,
+   "iou": 0.09282663205775991
+  },
+  {
+   "case": "A6A8H0_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.016442398903840073,
+   "iou": 0.00828934783378795
+  },
+  {
+   "case": "A6A8H0_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.40281645063210114,
+   "iou": 0.2522042321256813
+  },
+  {
+   "case": "A6A8H0_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.7238917306052856,
+   "iou": 0.5672651356993736
+  },
+  {
+   "case": "A6B7Y4_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.15776136535920815,
+   "iou": 0.08563568388628935
+  },
+  {
+   "case": "A6B7Y4_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4899206197659511,
+   "iou": 0.3244336861880848
+  },
+  {
+   "case": "A6B7Y4_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.49298597194388777,
+   "iou": 0.3271276595744681
+  },
+  {
+   "case": "A6B7Y4_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.20829015544041452,
+   "iou": 0.11625216888374783
+  },
+  {
+   "case": "A6B7Y4_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6023133261879242,
+   "iou": 0.43093587244783843
+  },
+  {
+   "case": "A6B7Y4_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.34464057570463846,
+   "iou": 0.2081968245967742
+  },
+  {
+   "case": "A6J0Y2_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "A6J0Y2_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.49576921173734473,
+   "iou": 0.3295832099740123
+  },
+  {
+   "case": "A6J0Y2_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.34943070278759325,
+   "iou": 0.21170313986679354
+  },
+  {
+   "case": "A6J0Y2_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "A6J0Y2_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.2994883591797882,
+   "iou": 0.17611661807580176
+  },
+  {
+   "case": "A6J0Y2_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.4470643460677403,
+   "iou": 0.2878833678238426
+  },
+  {
+   "case": "A7E4J0_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.3785499688226291,
+   "iou": 0.23346385120962104
+  },
+  {
+   "case": "A7E4J0_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.3311697279381301,
+   "iou": 0.19844422376696458
+  },
+  {
+   "case": "A7E4J0_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6503300479247671,
+   "iou": 0.4818437625619724
+  },
+  {
+   "case": "A7E4J0_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.22369743074494045,
+   "iou": 0.1259343056846188
+  },
+  {
+   "case": "A7E4J0_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.29859009183805457,
+   "iou": 0.17549568179053643
+  },
+  {
+   "case": "A7E4J0_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.7253032440056417,
+   "iou": 0.569000619633531
+  },
+  {
+   "case": "A7F4G2_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.1831758981934487,
+   "iou": 0.10082203225469573
+  },
+  {
+   "case": "A7F4G2_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.621012520413718,
+   "iou": 0.45033949155218694
+  },
+  {
+   "case": "A7F4G2_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.8216833387996064,
+   "iou": 0.6973366038654907
+  },
+  {
+   "case": "A7F4G2_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "A7F4G2_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.45728221534588553,
+   "iou": 0.2964133945266021
+  },
+  {
+   "case": "A7F4G2_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.7462792202539836,
+   "iou": 0.5952515363151019
+  },
+  {
+   "case": "A8C5E9_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "A8C5E9_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.1936911102007374,
+   "iou": 0.10723033656899211
+  },
+  {
+   "case": "A8C5E9_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.38997739261492087,
+   "iou": 0.24221858179265154
+  },
+  {
+   "case": "A8C5E9_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "A8C5E9_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.14969595031698796,
+   "iou": 0.08090343332634081
+  },
+  {
+   "case": "A8C5E9_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.8648583773403744,
+   "iou": 0.7618946923239586
+  },
+  {
+   "case": "A9L7Y7_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.16993943842906956,
+   "iou": 0.0928600080224629
+  },
+  {
+   "case": "A9L7Y7_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5810025817555938,
+   "iou": 0.4094458342809491
+  },
+  {
+   "case": "A9L7Y7_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.429143849338854,
+   "iou": 0.27319105518238246
+  },
+  {
+   "case": "A9L7Y7_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.39540270325739585,
+   "iou": 0.246418652243824
+  },
+  {
+   "case": "A9L7Y7_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.3606080794621767,
+   "iou": 0.21996453376680952
+  },
+  {
+   "case": "A9L7Y7_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5228567728567729,
+   "iou": 0.35396484460614563
+  },
+  {
+   "case": "B0L3Y2_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.45477909680577655,
+   "iou": 0.29431332171709174
+  },
+  {
+   "case": "B0L3Y2_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6859721082854799,
+   "iou": 0.5220377075789736
+  },
+  {
+   "case": "B0L3Y2_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5767909066878139,
+   "iou": 0.4052748885586924
+  },
+  {
+   "case": "B0L3Y2_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.5593052809940695,
+   "iou": 0.38821915123003037
+  },
+  {
+   "case": "B0L3Y2_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6785681078568108,
+   "iou": 0.5135097101041374
+  },
+  {
+   "case": "B0L3Y2_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.44858966813057455,
+   "iou": 0.28914959435008464
+  },
+  {
+   "case": "B1G9J3_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.22327013761909345,
+   "iou": 0.1256635250785397
+  },
+  {
+   "case": "B1G9J3_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5925635701132312,
+   "iou": 0.42102332832247646
+  },
+  {
+   "case": "B1G9J3_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.3313625995065407,
+   "iou": 0.19858274746122084
+  },
+  {
+   "case": "B1G9J3_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.390291972858068,
+   "iou": 0.24246134471419575
+  },
+  {
+   "case": "B1G9J3_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6607222914072229,
+   "iou": 0.49334225991222197
+  },
+  {
+   "case": "B1G9J3_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5124706152170174,
+   "iou": 0.3445112550107925
+  },
+  {
+   "case": "B2L0L2_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.8365203863356453,
+   "iou": 0.7189815588612178
+  },
+  {
+   "case": "B2L0L2_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.7098461452855911,
+   "iou": 0.55020270853101
+  },
+  {
+   "case": "B2L0L2_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.391262788054149,
+   "iou": 0.24321112556406674
+  },
+  {
+   "case": "B2L0L2_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.46792766335638936,
+   "iou": 0.3054213904687441
+  },
+  {
+   "case": "B2L0L2_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5558194774346793,
+   "iou": 0.3848684210526316
+  },
+  {
+   "case": "B2L0L2_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5177007119656156,
+   "iou": 0.34925518493105207
+  },
+  {
+   "case": "B3E2W8_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.6201221130873374,
+   "iou": 0.44940361677568297
+  },
+  {
+   "case": "B3E2W8_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.33610815275272227,
+   "iou": 0.2020012017660736
+  },
+  {
+   "case": "B3E2W8_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.23147893683012052,
+   "iou": 0.13088842516538648
+  },
+  {
+   "case": "B3E2W8_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.2235985985985986,
+   "iou": 0.12587166302740016
+  },
+  {
+   "case": "B3E2W8_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.3485326450626135,
+   "iou": 0.21104422319981478
+  },
+  {
+   "case": "B3E2W8_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5806825363387402,
+   "iou": 0.40912801484230055
+  },
+  {
+   "case": "B3F0V9_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.4543992375052124,
+   "iou": 0.2939952208432899
+  },
+  {
+   "case": "B3F0V9_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.2853906380143262,
+   "iou": 0.16644644800248717
+  },
+  {
+   "case": "B3F0V9_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.7047836977024645,
+   "iou": 0.5441436279425106
+  },
+  {
+   "case": "B3F0V9_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.23851147574502887,
+   "iou": 0.13540336622170632
+  },
+  {
+   "case": "B3F0V9_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4412957778666514,
+   "iou": 0.2831170735283337
+  },
+  {
+   "case": "B3F0V9_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6933076006130442,
+   "iou": 0.5305821025195482
+  },
+  {
+   "case": "B3S2Z4_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.26805042658856487,
+   "iou": 0.15476803176237042
+  },
+  {
+   "case": "B3S2Z4_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.440236021354313,
+   "iou": 0.282245280299755
+  },
+  {
+   "case": "B3S2Z4_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.3035811311434922,
+   "iou": 0.17895411134404846
+  },
+  {
+   "case": "B3S2Z4_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.6326924561809899,
+   "iou": 0.4627287101874859
+  },
+  {
+   "case": "B3S2Z4_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.3829296424452134,
+   "iou": 0.23680456490727533
+  },
+  {
+   "case": "B3S2Z4_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5458757017784932,
+   "iou": 0.3753982396457692
+  },
+  {
+   "case": "B4E1K1_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.5700446466178081,
+   "iou": 0.39864506627393226
+  },
+  {
+   "case": "B4E1K1_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.40589318600368324,
+   "iou": 0.2546210720887246
+  },
+  {
+   "case": "B4E1K1_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5175454126978506,
+   "iou": 0.349113839392347
+  },
+  {
+   "case": "B4E1K1_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.35856525911708254,
+   "iou": 0.21844624716801872
+  },
+  {
+   "case": "B4E1K1_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6064260487552761,
+   "iou": 0.4351588577079985
+  },
+  {
+   "case": "B4E1K1_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.3488551087165673,
+   "iou": 0.21128073651089616
+  },
+  {
+   "case": "B4S1Y2_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.2776940030158914,
+   "iou": 0.16123383620689655
+  },
+  {
+   "case": "B4S1Y2_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6200138467273792,
+   "iou": 0.449289904291448
+  },
+  {
+   "case": "B4S1Y2_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.33317104228306055,
+   "iou": 0.1998831618208781
+  },
+  {
+   "case": "B4S1Y2_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.009890990143837286,
+   "iou": 0.004970074551118267
+  },
+  {
+   "case": "B4S1Y2_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5689518413597734,
+   "iou": 0.3975770053052498
+  },
+  {
+   "case": "B4S1Y2_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.4783769112458156,
+   "iou": 0.31438594404970716
+  },
+  {
+   "case": "B5F8L9_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.5493035770813549,
+   "iou": 0.37864819158802027
+  },
+  {
+   "case": "B5F8L9_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.17530409141172135,
+   "iou": 0.09607304460245637
+  },
+  {
+   "case": "B5F8L9_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5533778005814948,
+   "iou": 0.3825309751253192
+  },
+  {
+   "case": "B5F8L9_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.30235715167222016,
+   "iou": 0.17810410002907823
+  },
+  {
+   "case": "B5F8L9_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.440463645943098,
+   "iou": 0.28243243243243243
+  },
+  {
+   "case": "B5F8L9_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5075806107196241,
+   "iou": 0.3401058806696237
+  },
+  {
+   "case": "B5L5Y4_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.048816386606157246,
+   "iou": 0.02501885843600704
+  },
+  {
+   "case": "B5L5Y4_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6638266345619559,
+   "iou": 0.49681175492098695
+  },
+  {
+   "case": "B5L5Y4_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.29725963771481656,
+   "iou": 0.1745771958537916
+  },
+  {
+   "case": "B5L5Y4_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.025966888782029265,
+   "iou": 0.01315423162583519
+  },
+  {
+   "case": "B5L5Y4_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.26866504008365283,
+   "iou": 0.15517796746658077
+  },
+  {
+   "case": "B5L5Y4_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5264939083349449,
+   "iou": 0.3573069099022246
+  },
+  {
+   "case": "B5T6V0_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.38195644659522987,
+   "iou": 0.2360606707968383
+  },
+  {
+   "case": "B5T6V0_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5583175849202888,
+   "iou": 0.3872680828179618
+  },
+  {
+   "case": "B5T6V0_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.49113407322362546,
+   "iou": 0.3254988163679405
+  },
+  {
+   "case": "B5T6V0_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.42174827275458093,
+   "iou": 0.2672249714503236
+  },
+  {
+   "case": "B5T6V0_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.3249665555631136,
+   "iou": 0.19400601023364106
+  },
+  {
+   "case": "B5T6V0_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.2873216564203689,
+   "iou": 0.16776159837453436
+  },
+  {
+   "case": "B6I0T4_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "B6I0T4_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.31623245300975494,
+   "iou": 0.18781241720392122
+  },
+  {
+   "case": "B6I0T4_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.25295869897753803,
+   "iou": 0.1447926267281106
+  },
+  {
+   "case": "B6I0T4_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "B6I0T4_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4957461372970859,
+   "iou": 0.329562814887047
+  },
+  {
+   "case": "B6I0T4_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.43243004288050924,
+   "iou": 0.2758601240834743
+  },
+  {
+   "case": "B7F5P0_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.21914801296612982,
+   "iou": 0.12305796021326607
+  },
+  {
+   "case": "B7F5P0_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4746772591857001,
+   "iou": 0.3111979166666667
+  },
+  {
+   "case": "B7F5P0_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6789424339021188,
+   "iou": 0.5139385681031057
+  },
+  {
+   "case": "B7F5P0_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.2837253668337629,
+   "iou": 0.16531466546839155
+  },
+  {
+   "case": "B7F5P0_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6402777223574478,
+   "iou": 0.4708886019485855
+  },
+  {
+   "case": "B7F5P0_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.763161165462261,
+   "iou": 0.6170255526844675
+  },
+  {
+   "case": "B8P5Q9_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.6226124661246613,
+   "iou": 0.4520241767927973
+  },
+  {
+   "case": "B8P5Q9_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.3570308772408152,
+   "iou": 0.21730833056754065
+  },
+  {
+   "case": "B8P5Q9_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.4128113879003559,
+   "iou": 0.2600896860986547
+  },
+  {
+   "case": "B8P5Q9_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.6646217024952736,
+   "iou": 0.4977029383637421
+  },
+  {
+   "case": "B8P5Q9_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6169022556390977,
+   "iou": 0.4460293989736453
+  },
+  {
+   "case": "B8P5Q9_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.44087373157712556,
+   "iou": 0.2827697413007408
+  },
+  {
+   "case": "B9G4U2_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "B9G4U2_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6372959193601744,
+   "iou": 0.46767007482721196
+  },
+  {
+   "case": "B9G4U2_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.9113016095171449,
+   "iou": 0.8370560822754298
+  },
+  {
+   "case": "B9G4U2_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "B9G4U2_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5686264545962701,
+   "iou": 0.39725930133484805
+  },
+  {
+   "case": "B9G4U2_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.9571463080763346,
+   "iou": 0.917814565445673
+  },
+  {
+   "case": "B9H8N8_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.5357845617585877,
+   "iou": 0.365919213638458
+  },
+  {
+   "case": "B9H8N8_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.3451034962602192,
+   "iou": 0.20853479083455959
+  },
+  {
+   "case": "B9H8N8_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6038817105476564,
+   "iou": 0.4325433705080545
+  },
+  {
+   "case": "B9H8N8_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.45612708018154313,
+   "iou": 0.2954434100930916
+  },
+  {
+   "case": "B9H8N8_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.3696653361989561,
+   "iou": 0.22674199623352165
+  },
+  {
+   "case": "B9H8N8_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.44303922537298684,
+   "iou": 0.28455387739560856
+  },
+  {
+   "case": "C0L7V1_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.1466171977302488,
+   "iou": 0.07910788723770047
+  },
+  {
+   "case": "C0L7V1_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.7373016539333389,
+   "iou": 0.5839095744680851
+  },
+  {
+   "case": "C0L7V1_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.3857612533993587,
+   "iou": 0.238974101081217
+  },
+  {
+   "case": "C0L7V1_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.561963190184049,
+   "iou": 0.39078498293515357
+  },
+  {
+   "case": "C0L7V1_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.619544225569718,
+   "iou": 0.44879686625629545
+  },
+  {
+   "case": "C0L7V1_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.3233290133832908,
+   "iou": 0.19283986898092875
+  },
+  {
+   "case": "C0N8P4_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.5155903901857216,
+   "iou": 0.34733700642791554
+  },
+  {
+   "case": "C0N8P4_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.7102761430511544,
+   "iou": 0.5507195507195507
+  },
+  {
+   "case": "C0N8P4_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.45010496850944715,
+   "iou": 0.2904099692974535
+  },
+  {
+   "case": "C0N8P4_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.5695917448097948,
+   "iou": 0.3982022214588343
+  },
+  {
+   "case": "C0N8P4_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6677665498040833,
+   "iou": 0.5012383900928793
+  },
+  {
+   "case": "C0N8P4_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5280606809562364,
+   "iou": 0.35875166464014824
+  },
+  {
+   "case": "C6U4W8_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.42808728715490163,
+   "iou": 0.2723352789609297
+  },
+  {
+   "case": "C6U4W8_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.3645602017388686,
+   "iou": 0.2229126392340974
+  },
+  {
+   "case": "C6U4W8_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6841985944230333,
+   "iou": 0.519986216402481
+  },
+  {
+   "case": "C6U4W8_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.21114009513579868,
+   "iou": 0.11803053697032082
+  },
+  {
+   "case": "C6U4W8_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.37965452805250444,
+   "iou": 0.2343046804680468
+  },
+  {
+   "case": "C6U4W8_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5643464476149301,
+   "iou": 0.3930937562738406
+  },
+  {
+   "case": "C7L8Z8_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.16347706915961038,
+   "iou": 0.08901444485901605
+  },
+  {
+   "case": "C7L8Z8_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.3491167873935697,
+   "iou": 0.21147273455060506
+  },
+  {
+   "case": "C7L8Z8_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.1640267916175583,
+   "iou": 0.08934051481179933
+  },
+  {
+   "case": "C7L8Z8_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "C7L8Z8_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5766387914755867,
+   "iou": 0.4051247062391024
+  },
+  {
+   "case": "C7L8Z8_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.4701925613294645,
+   "iou": 0.3073540822484697
+  },
+  {
+   "case": "C7M6W0_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.39731878040099655,
+   "iou": 0.24790880153971426
+  },
+  {
+   "case": "C7M6W0_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.7594734033090198,
+   "iou": 0.6122185572924136
+  },
+  {
+   "case": "C7M6W0_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.4290866172709986,
+   "iou": 0.2731446698388847
+  },
+  {
+   "case": "C7M6W0_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.017652050919377653,
+   "iou": 0.008904617843484217
+  },
+  {
+   "case": "C7M6W0_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6636155606407322,
+   "iou": 0.4965753424657534
+  },
+  {
+   "case": "C7M6W0_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.533263839767693,
+   "iou": 0.3635717549114168
+  },
+  {
+   "case": "C8O0P2_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "C8O0P2_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6267922105713675,
+   "iou": 0.4564438211002026
+  },
+  {
+   "case": "C8O0P2_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.10993598664069024,
+   "iou": 0.05816521867177146
+  },
+  {
+   "case": "C8O0P2_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "C8O0P2_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.3214145822841475,
+   "iou": 0.1914794319621308
+  },
+  {
+   "case": "C8O0P2_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.7391304347826086,
+   "iou": 0.5862068965517241
+  },
+  {
+   "case": "D1H2O9_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.2600248259485131,
+   "iou": 0.14944168734491314
+  },
+  {
+   "case": "D1H2O9_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.7316775244299675,
+   "iou": 0.5768860353130016
+  },
+  {
+   "case": "D1H2O9_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.2572665429808287,
+   "iou": 0.14762242725337119
+  },
+  {
+   "case": "D1H2O9_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.5501401497719951,
+   "iou": 0.379443674976916
+  },
+  {
+   "case": "D1H2O9_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4125896313217844,
+   "iou": 0.2599136552606332
+  },
+  {
+   "case": "D1H2O9_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.528916515854906,
+   "iou": 0.35954214805305945
+  },
+  {
+   "case": "D1L6T4_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "D1L6T4_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4807316543638732,
+   "iou": 0.3164231360080026
+  },
+  {
+   "case": "D1L6T4_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.1988934327640125,
+   "iou": 0.1104284645795491
+  },
+  {
+   "case": "D1L6T4_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.004835420914651908,
+   "iou": 0.002423569947732648
+  },
+  {
+   "case": "D1L6T4_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4426817408217846,
+   "iou": 0.2842590062839077
+  },
+  {
+   "case": "D1L6T4_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.9332720588235294,
+   "iou": 0.8748922970877132
+  },
+  {
+   "case": "D3K5Q2_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "D3K5Q2_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4645353159851301,
+   "iou": 0.30253728452450124
+  },
+  {
+   "case": "D3K5Q2_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.3477547672749641,
+   "iou": 0.2104740630429387
+  },
+  {
+   "case": "D3K5Q2_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.6093903293622985,
+   "iou": 0.43821810118927634
+  },
+  {
+   "case": "D3K5Q2_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.572987208427389,
+   "iou": 0.4015291326127076
+  },
+  {
+   "case": "D3K5Q2_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.48628691983122363,
+   "iou": 0.32125435540069686
+  },
+  {
+   "case": "D3Q0W9_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.346620699561876,
+   "iou": 0.2096437880104257
+  },
+  {
+   "case": "D3Q0W9_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.7606022052586938,
+   "iou": 0.6136869118905047
+  },
+  {
+   "case": "D3Q0W9_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.4304399524375743,
+   "iou": 0.27424242424242423
+  },
+  {
+   "case": "D3Q0W9_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.015562403697996918,
+   "iou": 0.00784222377513782
+  },
+  {
+   "case": "D3Q0W9_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6143014301430143,
+   "iou": 0.443315338202604
+  },
+  {
+   "case": "D3Q0W9_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5773779776778277,
+   "iou": 0.4058548009367681
+  },
+  {
+   "case": "D6E9U8_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.45911794727394317,
+   "iou": 0.29795787838640414
+  },
+  {
+   "case": "D6E9U8_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.7068647441499175,
+   "iou": 0.5466286229163538
+  },
+  {
+   "case": "D6E9U8_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5028618879563451,
+   "iou": 0.3358820965888832
+  },
+  {
+   "case": "D6E9U8_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.3684710351377018,
+   "iou": 0.22584400465657742
+  },
+  {
+   "case": "D6E9U8_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.783287699016327,
+   "iou": 0.6437739623270545
+  },
+  {
+   "case": "D6E9U8_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.39435237679895335,
+   "iou": 0.24560331364161064
+  },
+  {
+   "case": "D9F5P1_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.029320004025629842,
+   "iou": 0.014878115211766308
+  },
+  {
+   "case": "D9F5P1_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4429988734237017,
+   "iou": 0.28452058631313604
+  },
+  {
+   "case": "D9F5P1_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.7169664811699237,
+   "iou": 0.5588057292717369
+  },
+  {
+   "case": "D9F5P1_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.07482825087727969,
+   "iou": 0.03886835079071678
+  },
+  {
+   "case": "D9F5P1_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.3372371009229838,
+   "iou": 0.20281731154224147
+  },
+  {
+   "case": "D9F5P1_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6776984970396235,
+   "iou": 0.5125143513203214
+  },
+  {
+   "case": "D9I8O7_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.011165736188650946,
+   "iou": 0.005614211496564438
+  },
+  {
+   "case": "D9I8O7_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.7004169688179841,
+   "iou": 0.5389551510078817
+  },
+  {
+   "case": "D9I8O7_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5650811734548562,
+   "iou": 0.39380706629614926
+  },
+  {
+   "case": "D9I8O7_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.46878740157480314,
+   "iou": 0.30615435247655093
+  },
+  {
+   "case": "D9I8O7_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6953448449964658,
+   "iou": 0.5329721362229102
+  },
+  {
+   "case": "D9I8O7_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5309230318681611,
+   "iou": 0.3613990576295759
+  },
+  {
+   "case": "E0J2Z9_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.00018893769779415237,
+   "iou": 9.447777410364212e-05
+  },
+  {
+   "case": "E0J2Z9_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5416089832333487,
+   "iou": 0.37137432760257355
+  },
+  {
+   "case": "E0J2Z9_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.26475098339889325,
+   "iou": 0.15257232873554386
+  },
+  {
+   "case": "E0J2Z9_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.4750771997491748,
+   "iou": 0.31154180373657747
+  },
+  {
+   "case": "E0J2Z9_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.44984738997730417,
+   "iou": 0.29019555046952306
+  },
+  {
+   "case": "E0J2Z9_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5907449570021898,
+   "iou": 0.4191895284941036
+  },
+  {
+   "case": "E0J7L9_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.01535743408534928,
+   "iou": 0.007738135999452167
+  },
+  {
+   "case": "E0J7L9_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.45742440497476855,
+   "iou": 0.29653289372005565
+  },
+  {
+   "case": "E0J7L9_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6364961897163608,
+   "iou": 0.46680924902142773
+  },
+  {
+   "case": "E0J7L9_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.04049923586347427,
+   "iou": 0.020668139867411933
+  },
+  {
+   "case": "E0J7L9_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4495315367526321,
+   "iou": 0.2899327186643409
+  },
+  {
+   "case": "E0J7L9_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.7393433410933612,
+   "iou": 0.5864747834946511
+  },
+  {
+   "case": "E1L7M3_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 4.978468125357827e-05,
+   "iou": 2.4892960270835408e-05
+  },
+  {
+   "case": "E1L7M3_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.3239286061352078,
+   "iou": 0.19326659193691778
+  },
+  {
+   "case": "E1L7M3_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5925939228503699,
+   "iou": 0.4210539747352303
+  },
+  {
+   "case": "E1L7M3_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0043041045506123565,
+   "iou": 0.0021566935926593993
+  },
+  {
+   "case": "E1L7M3_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.665667487421047,
+   "iou": 0.4988767650834403
+  },
+  {
+   "case": "E1L7M3_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.4911421197672893,
+   "iou": 0.32550588508146344
+  },
+  {
+   "case": "E3F5U2_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.35726342964948865,
+   "iou": 0.2174806576402321
+  },
+  {
+   "case": "E3F5U2_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.7124188662916486,
+   "iou": 0.5533001747546713
+  },
+  {
+   "case": "E3F5U2_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.41467341306347744,
+   "iou": 0.2615697083998259
+  },
+  {
+   "case": "E3F5U2_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.6836114594386032,
+   "iou": 0.5193082728804865
+  },
+  {
+   "case": "E3F5U2_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.39425444596443227,
+   "iou": 0.24552734707786675
+  },
+  {
+   "case": "E3F5U2_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6170835014118596,
+   "iou": 0.44621891635674177
+  },
+  {
+   "case": "E3L8U8_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.06048566911257956,
+   "iou": 0.031185987207892646
+  },
+  {
+   "case": "E3L8U8_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6547349483544775,
+   "iou": 0.48669587272308046
+  },
+  {
+   "case": "E3L8U8_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.1403954174732633,
+   "iou": 0.07549745725110071
+  },
+  {
+   "case": "E3L8U8_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.005357494583415403,
+   "iou": 0.0026859422522415768
+  },
+  {
+   "case": "E3L8U8_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4637523954152656,
+   "iou": 0.3018734701562794
+  },
+  {
+   "case": "E3L8U8_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5898713158987131,
+   "iou": 0.4183102737709744
+  },
+  {
+   "case": "E4H7L4_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.41111287003324365,
+   "iou": 0.25874265218690845
+  },
+  {
+   "case": "E4H7L4_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6584325802769582,
+   "iou": 0.49079350809882333
+  },
+  {
+   "case": "E4H7L4_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.20360406396537212,
+   "iou": 0.11334030537544447
+  },
+  {
+   "case": "E4H7L4_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.3067853579118744,
+   "iou": 0.18118515531707013
+  },
+  {
+   "case": "E4H7L4_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.44016835695256007,
+   "iou": 0.28218965739956653
+  },
+  {
+   "case": "E4H7L4_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.8305612222106408,
+   "iou": 0.7102220637669349
+  },
+  {
+   "case": "E4I9O7_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "E4I9O7_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.8175173552708034,
+   "iou": 0.6913567475301299
+  },
+  {
+   "case": "E4I9O7_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.1798916198954906,
+   "iou": 0.09883566377797863
+  },
+  {
+   "case": "E4I9O7_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.3255889732477435,
+   "iou": 0.19444985015373836
+  },
+  {
+   "case": "E4I9O7_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5915400850153087,
+   "iou": 0.4199907137731628
+  },
+  {
+   "case": "E4I9O7_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.4877236002389261,
+   "iou": 0.3225095626143356
+  },
+  {
+   "case": "E5J6L2_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.8637554585152838,
+   "iou": 0.760184473481937
+  },
+  {
+   "case": "E5J6L2_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.713386524822695,
+   "iou": 0.5544684076345345
+  },
+  {
+   "case": "E5J6L2_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.4276020840906337,
+   "iou": 0.2719426677968714
+  },
+  {
+   "case": "E5J6L2_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.5643381934808817,
+   "iou": 0.3930857468787629
+  },
+  {
+   "case": "E5J6L2_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.49617931737137033,
+   "iou": 0.32994579945799457
+  },
+  {
+   "case": "E5J6L2_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.4995072024260804,
+   "iou": 0.33289543490892554
+  },
+  {
+   "case": "E5S7W7_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "E5S7W7_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6256007689843,
+   "iou": 0.4551812565567082
+  },
+  {
+   "case": "E5S7W7_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.29620512820512823,
+   "iou": 0.17385022875030098
+  },
+  {
+   "case": "E5S7W7_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.37808003153952296,
+   "iou": 0.2331064657267866
+  },
+  {
+   "case": "E5S7W7_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.2785239926099765,
+   "iou": 0.16179371156746722
+  },
+  {
+   "case": "E5S7W7_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5922890103217973,
+   "iou": 0.4207461720940263
+  },
+  {
+   "case": "E6H0V9_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.47405043423668514,
+   "iou": 0.31065930675078
+  },
+  {
+   "case": "E6H0V9_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5872702115042499,
+   "iou": 0.41569889464110815
+  },
+  {
+   "case": "E6H0V9_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6413048119209257,
+   "iou": 0.4720005027968072
+  },
+  {
+   "case": "E6H0V9_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.008350385481904053,
+   "iou": 0.004192698063471637
+  },
+  {
+   "case": "E6H0V9_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4665896302250804,
+   "iou": 0.30428229743455326
+  },
+  {
+   "case": "E6H0V9_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6796039173802068,
+   "iou": 0.5146970112421168
+  },
+  {
+   "case": "E6J4N8_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.5010138248847926,
+   "iou": 0.3342351205115593
+  },
+  {
+   "case": "E6J4N8_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4743054104867349,
+   "iou": 0.3108783459984939
+  },
+  {
+   "case": "E6J4N8_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.20100431430794258,
+   "iou": 0.11173140430885359
+  },
+  {
+   "case": "E6J4N8_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.016263329600233724,
+   "iou": 0.00819833087874325
+  },
+  {
+   "case": "E6J4N8_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.48557602130772404,
+   "iou": 0.32063413425811244
+  },
+  {
+   "case": "E6J4N8_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.47252286851476855,
+   "iou": 0.3093485714285714
+  },
+  {
+   "case": "E6M6P2_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.3861978232268867,
+   "iou": 0.23930927147409767
+  },
+  {
+   "case": "E6M6P2_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5562678765164217,
+   "iou": 0.3852985380516464
+  },
+  {
+   "case": "E6M6P2_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.3860781376051631,
+   "iou": 0.23921736646672379
+  },
+  {
+   "case": "E6M6P2_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.5380837657524092,
+   "iou": 0.3680674399442226
+  },
+  {
+   "case": "E6M6P2_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.7379302510507781,
+   "iou": 0.5846984698469847
+  },
+  {
+   "case": "E6M6P2_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6316648269904497,
+   "iou": 0.46163019079685746
+  },
+  {
+   "case": "E7L0N6_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.8780357619428877,
+   "iou": 0.7825880114176974
+  },
+  {
+   "case": "E7L0N6_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6883651328095772,
+   "iou": 0.5248146035367941
+  },
+  {
+   "case": "E7L0N6_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.286839025428237,
+   "iou": 0.16743261706620297
+  },
+  {
+   "case": "E7L0N6_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.538107563991947,
+   "iou": 0.36808971080070824
+  },
+  {
+   "case": "E7L0N6_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.37777422960242696,
+   "iou": 0.2328740157480315
+  },
+  {
+   "case": "E7L0N6_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5970976445708451,
+   "iou": 0.42561596839588317
+  },
+  {
+   "case": "E9V9Z2_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "E9V9Z2_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.8599632280751861,
+   "iou": 0.754329377133373
+  },
+  {
+   "case": "E9V9Z2_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.8679199807182454,
+   "iou": 0.7666595699382585
+  },
+  {
+   "case": "E9V9Z2_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "E9V9Z2_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5783859319008813,
+   "iou": 0.4068515815085158
+  },
+  {
+   "case": "E9V9Z2_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5790877655195126,
+   "iou": 0.4075464701246929
+  },
+  {
+   "case": "F0I6U8_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.02957906712172924,
+   "iou": 0.015011547344110854
+  },
+  {
+   "case": "F0I6U8_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.14884932696482847,
+   "iou": 0.08040908237943328
+  },
+  {
+   "case": "F0I6U8_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.4171718421378201,
+   "iou": 0.2635610442394873
+  },
+  {
+   "case": "F0I6U8_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "F0I6U8_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5200265545474663,
+   "iou": 0.3513755980861244
+  },
+  {
+   "case": "F0I6U8_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.10508569822983985,
+   "iou": 0.05545670225385528
+  },
+  {
+   "case": "F0K4T6_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.5259964039556488,
+   "iou": 0.35684879288437105
+  },
+  {
+   "case": "F0K4T6_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.2792399718508093,
+   "iou": 0.16227711434647474
+  },
+  {
+   "case": "F0K4T6_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6266719639782811,
+   "iou": 0.4563162970106075
+  },
+  {
+   "case": "F0K4T6_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.35466679704688797,
+   "iou": 0.21555925353619398
+  },
+  {
+   "case": "F0K4T6_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.380327868852459,
+   "iou": 0.23481781376518218
+  },
+  {
+   "case": "F0K4T6_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5036311138332312,
+   "iou": 0.3365688223599579
+  },
+  {
+   "case": "F1K2S9_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.06503473905315883,
+   "iou": 0.03361028767066093
+  },
+  {
+   "case": "F1K2S9_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.19823257682265516,
+   "iou": 0.1100211793557017
+  },
+  {
+   "case": "F1K2S9_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.36584862858321304,
+   "iou": 0.223876829883897
+  },
+  {
+   "case": "F1K2S9_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.012704617639872955,
+   "iou": 0.006392918613228424
+  },
+  {
+   "case": "F1K2S9_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.15037452004783786,
+   "iou": 0.0812999829845159
+  },
+  {
+   "case": "F1K2S9_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6343770384866275,
+   "iou": 0.46453307857654647
+  },
+  {
+   "case": "F5I1Z8_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.4043443164306157,
+   "iou": 0.25340323767476086
+  },
+  {
+   "case": "F5I1Z8_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.7524214851775756,
+   "iou": 0.6031055169980002
+  },
+  {
+   "case": "F5I1Z8_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5195054615292282,
+   "iou": 0.3508999513539809
+  },
+  {
+   "case": "F5I1Z8_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.45365003445340685,
+   "iou": 0.29336828309305374
+  },
+  {
+   "case": "F5I1Z8_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4232254505332843,
+   "iou": 0.26841215231208815
+  },
+  {
+   "case": "F5I1Z8_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.4707718723171779,
+   "iou": 0.30784934163519445
+  },
+  {
+   "case": "F9M1R2_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.01430011916765973,
+   "iou": 0.00720155110331456
+  },
+  {
+   "case": "F9M1R2_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6545796890184645,
+   "iou": 0.4865243104148797
+  },
+  {
+   "case": "F9M1R2_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.49076082241693414,
+   "iou": 0.3251710064953728
+  },
+  {
+   "case": "F9M1R2_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.008861895758131363,
+   "iou": 0.004450668559479732
+  },
+  {
+   "case": "F9M1R2_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.7055709499979321,
+   "iou": 0.5450827528915586
+  },
+  {
+   "case": "F9M1R2_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6017629717837383,
+   "iou": 0.43037264758423
+  },
+  {
+   "case": "G1J5K3_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.14689872992406425,
+   "iou": 0.0792718305773136
+  },
+  {
+   "case": "G1J5K3_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6540791883894603,
+   "iou": 0.4859715242881072
+  },
+  {
+   "case": "G1J5K3_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.4578463528433501,
+   "iou": 0.2968876374202438
+  },
+  {
+   "case": "G1J5K3_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.3859451267863751,
+   "iou": 0.23911524520721428
+  },
+  {
+   "case": "G1J5K3_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.7292605509620282,
+   "iou": 0.5738867645244851
+  },
+  {
+   "case": "G1J5K3_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5603388737971361,
+   "iou": 0.38921581169246516
+  },
+  {
+   "case": "G1K1V3_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.39581824764663287,
+   "iou": 0.24674152231563504
+  },
+  {
+   "case": "G1K1V3_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4139015728056824,
+   "iou": 0.2609557929754974
+  },
+  {
+   "case": "G1K1V3_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.3906088982481294,
+   "iou": 0.24270601336302897
+  },
+  {
+   "case": "G1K1V3_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.5633631810593414,
+   "iou": 0.3921402915698289
+  },
+  {
+   "case": "G1K1V3_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.7763157894736842,
+   "iou": 0.6344086021505376
+  },
+  {
+   "case": "G1K1V3_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5037297060114085,
+   "iou": 0.3366568914956012
+  },
+  {
+   "case": "G3M5S4_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.16570585869419494,
+   "iou": 0.09033766993129659
+  },
+  {
+   "case": "G3M5S4_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.7504267668146125,
+   "iou": 0.6005464480874317
+  },
+  {
+   "case": "G3M5S4_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.20800414454086258,
+   "iou": 0.11607400982943047
+  },
+  {
+   "case": "G3M5S4_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.011019283746556474,
+   "iou": 0.00554016620498615
+  },
+  {
+   "case": "G3M5S4_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6251740234215052,
+   "iou": 0.4547295687395759
+  },
+  {
+   "case": "G3M5S4_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5549342280449486,
+   "iou": 0.38402004864745337
+  },
+  {
+   "case": "G4I7V2_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "G4I7V2_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.8158850818847465,
+   "iou": 0.6890252537172528
+  },
+  {
+   "case": "G4I7V2_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.45667468705266046,
+   "iou": 0.295903062835491
+  },
+  {
+   "case": "G4I7V2_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.00261713168383846,
+   "iou": 0.0013102804301334378
+  },
+  {
+   "case": "G4I7V2_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.48022415859544554,
+   "iou": 0.3159835454099793
+  },
+  {
+   "case": "G4I7V2_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6493478102455731,
+   "iou": 0.4807661181548422
+  },
+  {
+   "case": "G7N8R7_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.2700717159349309,
+   "iou": 0.15611729019211323
+  },
+  {
+   "case": "G7N8R7_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6794911896569701,
+   "iou": 0.5145677062771418
+  },
+  {
+   "case": "G7N8R7_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.2750573036049177,
+   "iou": 0.15945880647499397
+  },
+  {
+   "case": "G7N8R7_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.1585318235064428,
+   "iou": 0.08608990670059373
+  },
+  {
+   "case": "G7N8R7_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4135223555070883,
+   "iou": 0.26065438548254055
+  },
+  {
+   "case": "G7N8R7_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.48526147333643077,
+   "iou": 0.32035989366777995
+  },
+  {
+   "case": "G7S6V0_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.6996172408054585,
+   "iou": 0.5380087023291528
+  },
+  {
+   "case": "G7S6V0_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.3300394566849401,
+   "iou": 0.19763308660561202
+  },
+  {
+   "case": "G7S6V0_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.8428350225225225,
+   "iou": 0.7283620217748312
+  },
+  {
+   "case": "G7S6V0_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.3176043557168784,
+   "iou": 0.18878101402373246
+  },
+  {
+   "case": "G7S6V0_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.34098677623174395,
+   "iou": 0.20553590010405828
+  },
+  {
+   "case": "G7S6V0_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6094849103698661,
+   "iou": 0.4383159268929504
+  },
+  {
+   "case": "G8K0M3_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "G8K0M3_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.46871696456161466,
+   "iou": 0.30609427108779236
+  },
+  {
+   "case": "G8K0M3_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.597438455648623,
+   "iou": 0.4259623815116875
+  },
+  {
+   "case": "G8K0M3_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "G8K0M3_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4442734908548552,
+   "iou": 0.2855730028660235
+  },
+  {
+   "case": "G8K0M3_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6478728132196679,
+   "iou": 0.4791507925836284
+  },
+  {
+   "case": "G8L0Z0_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "G8L0Z0_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.44311467673430865,
+   "iou": 0.2846161307531888
+  },
+  {
+   "case": "G8L0Z0_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.7547786410161549,
+   "iou": 0.6061401336964595
+  },
+  {
+   "case": "G8L0Z0_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "G8L0Z0_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6088265738213984,
+   "iou": 0.4376352813852814
+  },
+  {
+   "case": "G8L0Z0_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5972752780500997,
+   "iou": 0.42579650069889624
+  },
+  {
+   "case": "G8R0Z9_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.26781041000290784,
+   "iou": 0.15460802417324157
+  },
+  {
+   "case": "G8R0Z9_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.37987012987012986,
+   "iou": 0.23446893787575152
+  },
+  {
+   "case": "G8R0Z9_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.4287232786110783,
+   "iou": 0.2728502705953097
+  },
+  {
+   "case": "G8R0Z9_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.2793469810831822,
+   "iou": 0.16234939759036143
+  },
+  {
+   "case": "G8R0Z9_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.47428012300810735,
+   "iou": 0.3108566193311956
+  },
+  {
+   "case": "G8R0Z9_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6447657605552343,
+   "iou": 0.4757596449300102
+  },
+  {
+   "case": "G9N5V9_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.35383843452082286,
+   "iou": 0.21494757376249696
+  },
+  {
+   "case": "G9N5V9_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4070905299181862,
+   "iou": 0.2555641344120313
+  },
+  {
+   "case": "G9N5V9_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.8279965682340243,
+   "iou": 0.7064796448474544
+  },
+  {
+   "case": "G9N5V9_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.09489820747830319,
+   "iou": 0.04981267029972752
+  },
+  {
+   "case": "G9N5V9_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6509111090555916,
+   "iou": 0.4824820020569078
+  },
+  {
+   "case": "G9N5V9_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.8942716640085061,
+   "iou": 0.8087625458260713
+  },
+  {
+   "case": "H1N8S6_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.554561717352415,
+   "iou": 0.38366336633663367
+  },
+  {
+   "case": "H1N8S6_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.23598089509994694,
+   "iou": 0.13377456879261934
+  },
+  {
+   "case": "H1N8S6_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.635127653029837,
+   "iou": 0.46533850175786534
+  },
+  {
+   "case": "H1N8S6_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.3045848601304853,
+   "iou": 0.17965208223510806
+  },
+  {
+   "case": "H1N8S6_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4004535882067066,
+   "iou": 0.25035446627506586
+  },
+  {
+   "case": "H1N8S6_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.39247210138074523,
+   "iou": 0.24414637016119545
+  },
+  {
+   "case": "H2M9S1_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.323595990083001,
+   "iou": 0.1930298353909465
+  },
+  {
+   "case": "H2M9S1_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.706430568499534,
+   "iou": 0.5461095100864554
+  },
+  {
+   "case": "H2M9S1_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.3158447928527634,
+   "iou": 0.1875390056168088
+  },
+  {
+   "case": "H2M9S1_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.5736506094022055,
+   "iou": 0.4021809895833333
+  },
+  {
+   "case": "H2M9S1_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4059249921210211,
+   "iou": 0.254646105179913
+  },
+  {
+   "case": "H2M9S1_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6103292446739832,
+   "iou": 0.43918981696553006
+  },
+  {
+   "case": "H7K5U5_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.3711765971176597,
+   "iou": 0.22788019650309016
+  },
+  {
+   "case": "H7K5U5_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.27534083311531643,
+   "iou": 0.15964941850665768
+  },
+  {
+   "case": "H7K5U5_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.2497893850042123,
+   "iou": 0.14271961492178098
+  },
+  {
+   "case": "H7K5U5_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.5686941609271706,
+   "iou": 0.3973253971321455
+  },
+  {
+   "case": "H7K5U5_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.3588172833455852,
+   "iou": 0.21863335489971633
+  },
+  {
+   "case": "H7K5U5_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5818512813331466,
+   "iou": 0.41028932556532044
+  },
+  {
+   "case": "H7L8R8_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "H7L8R8_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6577647704408268,
+   "iou": 0.49005178522758247
+  },
+  {
+   "case": "H7L8R8_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.2626891297349501,
+   "iou": 0.15120444718962323
+  },
+  {
+   "case": "H7L8R8_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.3409991132131244,
+   "iou": 0.20554486494191435
+  },
+  {
+   "case": "H7L8R8_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4683419418489931,
+   "iou": 0.3057744771142771
+  },
+  {
+   "case": "H7L8R8_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6473351692855985,
+   "iou": 0.478562874251497
+  },
+  {
+   "case": "H7P5Z4_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.49881516587677727,
+   "iou": 0.3322809786898185
+  },
+  {
+   "case": "H7P5Z4_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.7429016303352263,
+   "iou": 0.5909653916211294
+  },
+  {
+   "case": "H7P5Z4_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.4446353666548744,
+   "iou": 0.28587210813621006
+  },
+  {
+   "case": "H7P5Z4_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.5938874855718563,
+   "iou": 0.422361282954221
+  },
+  {
+   "case": "H7P5Z4_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.7479316050744622,
+   "iou": 0.5973568281938326
+  },
+  {
+   "case": "H7P5Z4_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5176182076324054,
+   "iou": 0.34918008997242783
+  },
+  {
+   "case": "H8K2K7_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.33386194029850746,
+   "iou": 0.20038071776496277
+  },
+  {
+   "case": "H8K2K7_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.7208850931677019,
+   "iou": 0.5635811836115326
+  },
+  {
+   "case": "H8K2K7_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.34166359762192877,
+   "iou": 0.20602791878172588
+  },
+  {
+   "case": "H8K2K7_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.5774350500321307,
+   "iou": 0.4059112028910687
+  },
+  {
+   "case": "H8K2K7_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.3520196934094215,
+   "iou": 0.21360673546985334
+  },
+  {
+   "case": "H8K2K7_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5864877410642697,
+   "iou": 0.4149152137568665
+  },
+  {
+   "case": "I0I2J8_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.18541245636597464,
+   "iou": 0.10217884335007289
+  },
+  {
+   "case": "I0I2J8_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5583830158499345,
+   "iou": 0.38733104700423643
+  },
+  {
+   "case": "I0I2J8_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.20003242892660253,
+   "iou": 0.11113112932768819
+  },
+  {
+   "case": "I0I2J8_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.009262145433495125,
+   "iou": 0.004652619335212276
+  },
+  {
+   "case": "I0I2J8_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5399439011447199,
+   "iou": 0.3698103802778874
+  },
+  {
+   "case": "I0I2J8_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.46162706983441326,
+   "iou": 0.30007487832272556
+  },
+  {
+   "case": "I2J6Z6_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.3701928836707799,
+   "iou": 0.22713907674213465
+  },
+  {
+   "case": "I2J6Z6_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5774028919761838,
+   "iou": 0.40587942202291977
+  },
+  {
+   "case": "I2J6Z6_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6666231050705698,
+   "iou": 0.49995099480544936
+  },
+  {
+   "case": "I2J6Z6_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "I2J6Z6_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6119485548333564,
+   "iou": 0.4408687854936734
+  },
+  {
+   "case": "I2J6Z6_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.8421691622824767,
+   "iou": 0.7273680531282768
+  },
+  {
+   "case": "I4R8V6_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.28212054702009115,
+   "iou": 0.16422604422604423
+  },
+  {
+   "case": "I4R8V6_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6075054180449413,
+   "iou": 0.4362712975098296
+  },
+  {
+   "case": "I4R8V6_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.37560614777677326,
+   "iou": 0.23122849625581865
+  },
+  {
+   "case": "I4R8V6_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.5205228758169934,
+   "iou": 0.3518289450432939
+  },
+  {
+   "case": "I4R8V6_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.3560612541705877,
+   "iou": 0.21659034138218153
+  },
+  {
+   "case": "I4R8V6_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6081741173560873,
+   "iou": 0.43696135051088403
+  },
+  {
+   "case": "I5L3S2_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.4833205840290019,
+   "iou": 0.31867023376167714
+  },
+  {
+   "case": "I5L3S2_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.39731755424063114,
+   "iou": 0.247907846805159
+  },
+  {
+   "case": "I5L3S2_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.43145032760757923,
+   "iou": 0.2750632225433526
+  },
+  {
+   "case": "I5L3S2_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.2664868509777478,
+   "iou": 0.15372646646958146
+  },
+  {
+   "case": "I5L3S2_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.7519756838905776,
+   "iou": 0.602532878714077
+  },
+  {
+   "case": "I5L3S2_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.3199261992619926,
+   "iou": 0.19042389633208873
+  },
+  {
+   "case": "I6P4R0_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.000985067275617346,
+   "iou": 0.0004927763467353567
+  },
+  {
+   "case": "I6P4R0_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5368346759473338,
+   "iou": 0.3668995342648037
+  },
+  {
+   "case": "I6P4R0_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.4093892433910665,
+   "iou": 0.2573786463407645
+  },
+  {
+   "case": "I6P4R0_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.000680691063498752,
+   "iou": 0.00034046140626773237
+  },
+  {
+   "case": "I6P4R0_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.7130366697116012,
+   "iou": 0.554045832488339
+  },
+  {
+   "case": "I6P4R0_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.3817531940309651,
+   "iou": 0.23590542099192618
+  },
+  {
+   "case": "I6T4W8_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "I6T4W8_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6258403780869334,
+   "iou": 0.45543499321836856
+  },
+  {
+   "case": "I6T4W8_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5967786343612335,
+   "iou": 0.42529186696752674
+  },
+  {
+   "case": "I6T4W8_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.3029259896729776,
+   "iou": 0.17849898580121704
+  },
+  {
+   "case": "I6T4W8_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.3074229158736201,
+   "iou": 0.18163008276358403
+  },
+  {
+   "case": "I6T4W8_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5983722440869665,
+   "iou": 0.42691238209476035
+  },
+  {
+   "case": "I8N8Y1_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.022828761505513533,
+   "iou": 0.01154617316955129
+  },
+  {
+   "case": "I8N8Y1_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.615494422578869,
+   "iou": 0.4445590054792906
+  },
+  {
+   "case": "I8N8Y1_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5618316831683169,
+   "iou": 0.39065780868128464
+  },
+  {
+   "case": "I8N8Y1_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.48383121364487824,
+   "iou": 0.31911434795331145
+  },
+  {
+   "case": "I8N8Y1_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4302549165191235,
+   "iou": 0.274092221117229
+  },
+  {
+   "case": "I8N8Y1_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6390678810132354,
+   "iou": 0.4695810114974959
+  },
+  {
+   "case": "I8Z0Z6_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.415485407980941,
+   "iou": 0.2622162080890092
+  },
+  {
+   "case": "I8Z0Z6_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6123142250530785,
+   "iou": 0.4412484700122399
+  },
+  {
+   "case": "I8Z0Z6_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.3354334677419355,
+   "iou": 0.20151400454201362
+  },
+  {
+   "case": "I8Z0Z6_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.19748964323254808,
+   "iou": 0.10956366630076839
+  },
+  {
+   "case": "I8Z0Z6_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5594242930871556,
+   "iou": 0.38833383792511855
+  },
+  {
+   "case": "I8Z0Z6_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.4970906068162926,
+   "iou": 0.3307522123893805
+  },
+  {
+   "case": "J4J8Q3_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.48699990405833254,
+   "iou": 0.32187698161065315
+  },
+  {
+   "case": "J4J8Q3_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.2780914512922465,
+   "iou": 0.16150187041056666
+  },
+  {
+   "case": "J4J8Q3_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.45564531139485537,
+   "iou": 0.295039290363014
+  },
+  {
+   "case": "J4J8Q3_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.31724228152799583,
+   "iou": 0.1885252273964083
+  },
+  {
+   "case": "J4J8Q3_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.27412154696132596,
+   "iou": 0.1588301577545585
+  },
+  {
+   "case": "J4J8Q3_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.29084088777743045,
+   "iou": 0.17016606920769625
+  },
+  {
+   "case": "J6K4V3_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.003075503613716746,
+   "iou": 0.0015401201293700909
+  },
+  {
+   "case": "J6K4V3_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5828039499339581,
+   "iou": 0.41123735132256345
+  },
+  {
+   "case": "J6K4V3_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.38712981933320917,
+   "iou": 0.24002540562388128
+  },
+  {
+   "case": "J6K4V3_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.004466098254161592,
+   "iou": 0.0022380467955239063
+  },
+  {
+   "case": "J6K4V3_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4556173211061148,
+   "iou": 0.2950158191572287
+  },
+  {
+   "case": "J6K4V3_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.41802417235943246,
+   "iou": 0.264241820295632
+  },
+  {
+   "case": "J9L4S2_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.15481485760499106,
+   "iou": 0.08390207250641789
+  },
+  {
+   "case": "J9L4S2_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.7429610446856576,
+   "iou": 0.5910405891119488
+  },
+  {
+   "case": "J9L4S2_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.8524131115137539,
+   "iou": 0.7427874264389264
+  },
+  {
+   "case": "J9L4S2_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.22399368020395705,
+   "iou": 0.12612211888394662
+  },
+  {
+   "case": "J9L4S2_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6782479215783596,
+   "iou": 0.51314307172362
+  },
+  {
+   "case": "J9L4S2_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.8072508743411655,
+   "iou": 0.6767985462955315
+  },
+  {
+   "case": "K3P3Y6_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.019935662181142677,
+   "iou": 0.010068189098897076
+  },
+  {
+   "case": "K3P3Y6_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.15235704735421743,
+   "iou": 0.08246022162238954
+  },
+  {
+   "case": "K3P3Y6_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.4778514745943385,
+   "iou": 0.3139322258102167
+  },
+  {
+   "case": "K3P3Y6_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.2899392933118871,
+   "iou": 0.1695491231264033
+  },
+  {
+   "case": "K3P3Y6_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5646674516655904,
+   "iou": 0.39340531385625066
+  },
+  {
+   "case": "K3P3Y6_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.48779568645640076,
+   "iou": 0.3225726061535512
+  },
+  {
+   "case": "K5L4S1_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.19451124088705676,
+   "iou": 0.10773328823305568
+  },
+  {
+   "case": "K5L4S1_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.43859700702672505,
+   "iou": 0.28089929954055887
+  },
+  {
+   "case": "K5L4S1_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.19663477400197954,
+   "iou": 0.10903768752286865
+  },
+  {
+   "case": "K5L4S1_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.29563260305974187,
+   "iou": 0.17345591307981614
+  },
+  {
+   "case": "K5L4S1_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4648109357116635,
+   "iou": 0.30277113518075677
+  },
+  {
+   "case": "K5L4S1_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5155310026944129,
+   "iou": 0.34728310502283105
+  },
+  {
+   "case": "K6N4N7_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.39800158290463,
+   "iou": 0.24844068424627927
+  },
+  {
+   "case": "K6N4N7_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.36936425830135156,
+   "iou": 0.22651549261184561
+  },
+  {
+   "case": "K6N4N7_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6387580067310824,
+   "iou": 0.4692464748293243
+  },
+  {
+   "case": "K6N4N7_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.003011212805578668,
+   "iou": 0.0015078766715606524
+  },
+  {
+   "case": "K6N4N7_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4942486629057074,
+   "iou": 0.3282405605293889
+  },
+  {
+   "case": "K6N4N7_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.4009910123612978,
+   "iou": 0.2507747082481704
+  },
+  {
+   "case": "K7L2Y6_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.21506782153946724,
+   "iou": 0.1204907526094122
+  },
+  {
+   "case": "K7L2Y6_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.2771523703821151,
+   "iou": 0.1608687649549052
+  },
+  {
+   "case": "K7L2Y6_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.08929270776219941,
+   "iou": 0.04673280314831516
+  },
+  {
+   "case": "K7L2Y6_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.008323831242873432,
+   "iou": 0.004179309555161161
+  },
+  {
+   "case": "K7L2Y6_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.406035458317616,
+   "iou": 0.25473305566073456
+  },
+  {
+   "case": "K7L2Y6_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.4823569503392298,
+   "iou": 0.31783293867886014
+  },
+  {
+   "case": "K7N0R7_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.32896582121248547,
+   "iou": 0.19686361020525608
+  },
+  {
+   "case": "K7N0R7_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.465066593936088,
+   "iou": 0.3029881245002517
+  },
+  {
+   "case": "K7N0R7_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.8159294359692705,
+   "iou": 0.6890885228932143
+  },
+  {
+   "case": "K7N0R7_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.016960940479662574,
+   "iou": 0.008553003733454011
+  },
+  {
+   "case": "K7N0R7_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.42243887499361954,
+   "iou": 0.26777971914838544
+  },
+  {
+   "case": "K7N0R7_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.7905254570068405,
+   "iou": 0.6536106622388923
+  },
+  {
+   "case": "K7O3Q0_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.5702341137123745,
+   "iou": 0.39883040935672515
+  },
+  {
+   "case": "K7O3Q0_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6321717705033439,
+   "iou": 0.46217189912506434
+  },
+  {
+   "case": "K7O3Q0_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.4931828866948754,
+   "iou": 0.32730109204368174
+  },
+  {
+   "case": "K7O3Q0_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.5362689566965101,
+   "iou": 0.3663712395456248
+  },
+  {
+   "case": "K7O3Q0_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.11046531389143809,
+   "iou": 0.05846164915815225
+  },
+  {
+   "case": "K7O3Q0_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6588061901252763,
+   "iou": 0.4912087912087912
+  },
+  {
+   "case": "L2V5Z0_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.4202043459490574,
+   "iou": 0.2659865184915285
+  },
+  {
+   "case": "L2V5Z0_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5142116630669546,
+   "iou": 0.34608675427375274
+  },
+  {
+   "case": "L2V5Z0_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.8106862410378969,
+   "iou": 0.6816420266972872
+  },
+  {
+   "case": "L2V5Z0_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.295297670405522,
+   "iou": 0.1732253574591927
+  },
+  {
+   "case": "L2V5Z0_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6925147014850992,
+   "iou": 0.5296539106571123
+  },
+  {
+   "case": "L2V5Z0_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.7625460284061021,
+   "iou": 0.6162217309981296
+  },
+  {
+   "case": "L5U7Y4_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.5679064824654623,
+   "iou": 0.39655684179281686
+  },
+  {
+   "case": "L5U7Y4_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.7233640444129459,
+   "iou": 0.5666173205033309
+  },
+  {
+   "case": "L5U7Y4_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.40565594142540473,
+   "iou": 0.2544343796081736
+  },
+  {
+   "case": "L5U7Y4_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.5784390008317458,
+   "iou": 0.4069041013155163
+  },
+  {
+   "case": "L5U7Y4_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.7255917159763313,
+   "iou": 0.5693557748113756
+  },
+  {
+   "case": "L5U7Y4_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5784298727487658,
+   "iou": 0.406895067404958
+  },
+  {
+   "case": "L6T2T5_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "L6T2T5_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4841708080250322,
+   "iou": 0.31940987189605974
+  },
+  {
+   "case": "L6T2T5_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.8200138985406532,
+   "iou": 0.6949352179034158
+  },
+  {
+   "case": "L6T2T5_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "L6T2T5_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6430984274898078,
+   "iou": 0.47394626148167224
+  },
+  {
+   "case": "L6T2T5_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.2500696184906711,
+   "iou": 0.14290260980267347
+  },
+  {
+   "case": "L7Y7Z2_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.5544159151924004,
+   "iou": 0.38352380952380954
+  },
+  {
+   "case": "L7Y7Z2_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5879719444858976,
+   "iou": 0.4164024519129148
+  },
+  {
+   "case": "L7Y7Z2_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5650752478992732,
+   "iou": 0.3938013105370189
+  },
+  {
+   "case": "L7Y7Z2_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0009407337723424271,
+   "iou": 0.00047058823529411766
+  },
+  {
+   "case": "L7Y7Z2_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.49477491961414793,
+   "iou": 0.3287049399198932
+  },
+  {
+   "case": "L7Y7Z2_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.20453126721257298,
+   "iou": 0.11391524869109948
+  },
+  {
+   "case": "L8M2U8_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.4443374676709898,
+   "iou": 0.2856258722164917
+  },
+  {
+   "case": "L8M2U8_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.43752553149920964,
+   "iou": 0.28002091574591914
+  },
+  {
+   "case": "L8M2U8_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5586901130040334,
+   "iou": 0.3876266429896466
+  },
+  {
+   "case": "L8M2U8_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.34430892349226244,
+   "iou": 0.207954810156068
+  },
+  {
+   "case": "L8M2U8_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4394101240282476,
+   "iou": 0.28156668884874986
+  },
+  {
+   "case": "L8M2U8_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.3718942025113545,
+   "iou": 0.22842139809648834
+  },
+  {
+   "case": "L8N7P0_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.04329379167027448,
+   "iou": 0.022125851845296043
+  },
+  {
+   "case": "L8N7P0_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.7248296503852767,
+   "iou": 0.5684178985217738
+  },
+  {
+   "case": "L8N7P0_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.30606032653814225,
+   "iou": 0.18067959050315835
+  },
+  {
+   "case": "L8N7P0_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0017115960633290544,
+   "iou": 0.0008565310492505353
+  },
+  {
+   "case": "L8N7P0_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5770412774932209,
+   "iou": 0.40552214787837726
+  },
+  {
+   "case": "L8N7P0_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.7486276303751144,
+   "iou": 0.5982452933650155
+  },
+  {
+   "case": "L8N7Z0_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.13693855753555567,
+   "iou": 0.07350190091123046
+  },
+  {
+   "case": "L8N7Z0_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.8514939355093186,
+   "iou": 0.7413926332961278
+  },
+  {
+   "case": "L8N7Z0_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.11890733797536154,
+   "iou": 0.0632118451025057
+  },
+  {
+   "case": "L8N7Z0_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.3221396018229791,
+   "iou": 0.19199428162973553
+  },
+  {
+   "case": "L8N7Z0_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5653454692984777,
+   "iou": 0.3940638371120838
+  },
+  {
+   "case": "L8N7Z0_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.42450391619536276,
+   "iou": 0.2694414289943748
+  },
+  {
+   "case": "M2P5T8_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.5913394732590079,
+   "iou": 0.41978848844945055
+  },
+  {
+   "case": "M2P5T8_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4489463196666868,
+   "iou": 0.2894460232802585
+  },
+  {
+   "case": "M2P5T8_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5991786872800056,
+   "iou": 0.4277338457369497
+  },
+  {
+   "case": "M2P5T8_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.43131012057986723,
+   "iou": 0.2749492594032042
+  },
+  {
+   "case": "M2P5T8_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6462807345160286,
+   "iou": 0.4774111966892746
+  },
+  {
+   "case": "M2P5T8_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5142753885074087,
+   "iou": 0.3461444903916322
+  },
+  {
+   "case": "M4T4V6_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "M4T4V6_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6439741072077969,
+   "iou": 0.47489809053851106
+  },
+  {
+   "case": "M4T4V6_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.26421123444332323,
+   "iou": 0.15221393275845363
+  },
+  {
+   "case": "M4T4V6_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.44360519392344905,
+   "iou": 0.28502099351109655
+  },
+  {
+   "case": "M4T4V6_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.62052067381317,
+   "iou": 0.44982238010657194
+  },
+  {
+   "case": "M4T4V6_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.49291321007403,
+   "iou": 0.3270635860979463
+  },
+  {
+   "case": "M6M9N1_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.000691323885240235,
+   "iou": 0.00034578146611341634
+  },
+  {
+   "case": "M6M9N1_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.683329167708073,
+   "iou": 0.5189825360668185
+  },
+  {
+   "case": "M6M9N1_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.3435047951176983,
+   "iou": 0.2073684210526316
+  },
+  {
+   "case": "M6M9N1_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.4324235448865505,
+   "iou": 0.275854835326201
+  },
+  {
+   "case": "M6M9N1_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.38876889848812096,
+   "iou": 0.24128686327077747
+  },
+  {
+   "case": "M6M9N1_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.512296214423874,
+   "iou": 0.34435364041604755
+  },
+  {
+   "case": "M6V2Y0_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.538107520356041,
+   "iou": 0.3680896699647132
+  },
+  {
+   "case": "M6V2Y0_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.7464528069093153,
+   "iou": 0.5954724409448819
+  },
+  {
+   "case": "M6V2Y0_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5906292091591303,
+   "iou": 0.4190729742644549
+  },
+  {
+   "case": "M6V2Y0_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.36723672367236726,
+   "iou": 0.2249173098125689
+  },
+  {
+   "case": "M6V2Y0_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.771264122788318,
+   "iou": 0.6276891047883414
+  },
+  {
+   "case": "M6V2Y0_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.3574643178603575,
+   "iou": 0.21762956004383904
+  },
+  {
+   "case": "N7P3T8_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "N7P3T8_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.39275710284113646,
+   "iou": 0.24436698618199926
+  },
+  {
+   "case": "N7P3T8_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.09773005465805389,
+   "iou": 0.05137549215733744
+  },
+  {
+   "case": "N7P3T8_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.16233863704593215,
+   "iou": 0.088339799877476
+  },
+  {
+   "case": "N7P3T8_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.58895846310199,
+   "iou": 0.4173927185706652
+  },
+  {
+   "case": "N7P3T8_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6066356667085585,
+   "iou": 0.4353747632362226
+  },
+  {
+   "case": "N7W6Z8_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.29340003848374063,
+   "iou": 0.17192080458214945
+  },
+  {
+   "case": "N7W6Z8_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.1375341748113223,
+   "iou": 0.07384520722542082
+  },
+  {
+   "case": "N7W6Z8_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.14663555036950604,
+   "iou": 0.07911857292759707
+  },
+  {
+   "case": "N7W6Z8_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.5477036553274044,
+   "iou": 0.3771294042958417
+  },
+  {
+   "case": "N7W6Z8_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.057096047870616166,
+   "iou": 0.029386963677767004
+  },
+  {
+   "case": "N7W6Z8_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6381519807672207,
+   "iou": 0.4685926562691883
+  },
+  {
+   "case": "N9P5Z0_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.01538121546961326,
+   "iou": 0.007750211571867623
+  },
+  {
+   "case": "N9P5Z0_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.7172742076913441,
+   "iou": 0.5591796875
+  },
+  {
+   "case": "N9P5Z0_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5547351980690047,
+   "iou": 0.38382945279497005
+  },
+  {
+   "case": "N9P5Z0_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.21012827876699214,
+   "iou": 0.11739851313044873
+  },
+  {
+   "case": "N9P5Z0_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6291724230135033,
+   "iou": 0.45897269180754224
+  },
+  {
+   "case": "N9P5Z0_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.22936763129689175,
+   "iou": 0.12953995157384987
+  },
+  {
+   "case": "N9Q4T8_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.43362763915547026,
+   "iou": 0.2768356043525145
+  },
+  {
+   "case": "N9Q4T8_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6651323942237172,
+   "iou": 0.4982759273994922
+  },
+  {
+   "case": "N9Q4T8_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.43682335206249145,
+   "iou": 0.27944592995222023
+  },
+  {
+   "case": "N9Q4T8_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.4815574276749759,
+   "iou": 0.3171390452637402
+  },
+  {
+   "case": "N9Q4T8_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4366113174148115,
+   "iou": 0.2792724050508283
+  },
+  {
+   "case": "N9Q4T8_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5932928311057108,
+   "iou": 0.4217600110562139
+  },
+  {
+   "case": "O4O6U5_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.39363143631436315,
+   "iou": 0.24504428511176718
+  },
+  {
+   "case": "O4O6U5_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.524863722327289,
+   "iou": 0.35580693815987935
+  },
+  {
+   "case": "O4O6U5_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.3607125185551707,
+   "iou": 0.2200422577724117
+  },
+  {
+   "case": "O4O6U5_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.6555830356324998,
+   "iou": 0.4876337126115691
+  },
+  {
+   "case": "O4O6U5_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.3771007371007371,
+   "iou": 0.23236238115424213
+  },
+  {
+   "case": "O4O6U5_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5802165611759167,
+   "iou": 0.4086655368064255
+  },
+  {
+   "case": "O4T6Y7_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.38645359192558876,
+   "iou": 0.23950571857848096
+  },
+  {
+   "case": "O4T6Y7_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5860502600923144,
+   "iou": 0.41447743406394116
+  },
+  {
+   "case": "O4T6Y7_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.46469333333333335,
+   "iou": 0.30267134470420676
+  },
+  {
+   "case": "O4T6Y7_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "O4T6Y7_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.7625842598266654,
+   "iou": 0.6162716660771136
+  },
+  {
+   "case": "O4T6Y7_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.3733377844544595,
+   "iou": 0.22951156108906828
+  },
+  {
+   "case": "O5U2U7_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.6283529110403631,
+   "iou": 0.45810100578929114
+  },
+  {
+   "case": "O5U2U7_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5370151124730135,
+   "iou": 0.36706812015042606
+  },
+  {
+   "case": "O5U2U7_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5955663615560641,
+   "iou": 0.42406158984908043
+  },
+  {
+   "case": "O5U2U7_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.6798392272097815,
+   "iou": 0.5149669958552935
+  },
+  {
+   "case": "O5U2U7_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5982675649663137,
+   "iou": 0.4268058225762153
+  },
+  {
+   "case": "O5U2U7_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5841011922454507,
+   "iou": 0.4125303228214219
+  },
+  {
+   "case": "O9V8W5_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.552156862745098,
+   "iou": 0.38136511375947996
+  },
+  {
+   "case": "O9V8W5_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.3457535774019699,
+   "iou": 0.20900971746334887
+  },
+  {
+   "case": "O9V8W5_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.2614059342762948,
+   "iou": 0.15035478345975042
+  },
+  {
+   "case": "O9V8W5_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.6290792323202151,
+   "iou": 0.45887351563351125
+  },
+  {
+   "case": "O9V8W5_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.39129082426127526,
+   "iou": 0.24323279195668987
+  },
+  {
+   "case": "O9V8W5_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5333968859231014,
+   "iou": 0.3636954543484855
+  },
+  {
+   "case": "P3P9S5_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.030247955342074518,
+   "iou": 0.015356224873129902
+  },
+  {
+   "case": "P3P9S5_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4118905528656683,
+   "iou": 0.2593590470788429
+  },
+  {
+   "case": "P3P9S5_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6312233119046502,
+   "iou": 0.4611587247171752
+  },
+  {
+   "case": "P3P9S5_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "P3P9S5_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.29275205016883743,
+   "iou": 0.17147600042383357
+  },
+  {
+   "case": "P3P9S5_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.2675955185291583,
+   "iou": 0.15446480391344
+  },
+  {
+   "case": "P3R6Y5_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.2597434035342532,
+   "iou": 0.14925580748365558
+  },
+  {
+   "case": "P3R6Y5_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5926239932174651,
+   "iou": 0.4210843373493976
+  },
+  {
+   "case": "P3R6Y5_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.20589254766031195,
+   "iou": 0.11476043276661514
+  },
+  {
+   "case": "P3R6Y5_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.4263905325443787,
+   "iou": 0.2709633751974129
+  },
+  {
+   "case": "P3R6Y5_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4396244131455399,
+   "iou": 0.2817426886508605
+  },
+  {
+   "case": "P3R6Y5_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5246266064605766,
+   "iou": 0.35558903851586776
+  },
+  {
+   "case": "P3T5U1_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.3047635308178248,
+   "iou": 0.1797764125289556
+  },
+  {
+   "case": "P3T5U1_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6618187897024407,
+   "iou": 0.49456589631480324
+  },
+  {
+   "case": "P3T5U1_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.3582856304124468,
+   "iou": 0.21823871256146624
+  },
+  {
+   "case": "P3T5U1_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.5430633027992426,
+   "iou": 0.37274323849666313
+  },
+  {
+   "case": "P3T5U1_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.3339807863929865,
+   "iou": 0.20046634736576757
+  },
+  {
+   "case": "P3T5U1_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5808899620558814,
+   "iou": 0.4093339815264949
+  },
+  {
+   "case": "P8W4Z0_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.3127269583261283,
+   "iou": 0.18534460671278505
+  },
+  {
+   "case": "P8W4Z0_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.27164635282716465,
+   "iou": 0.1571705844295881
+  },
+  {
+   "case": "P8W4Z0_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5058903398426581,
+   "iou": 0.3385898326829529
+  },
+  {
+   "case": "P8W4Z0_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.21002199951112197,
+   "iou": 0.11733216802316054
+  },
+  {
+   "case": "P8W4Z0_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.3598684713619332,
+   "iou": 0.21941439761283105
+  },
+  {
+   "case": "P8W4Z0_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.15976867636269476,
+   "iou": 0.08681988742964353
+  },
+  {
+   "case": "Q1Q3T1_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.004355420456865458,
+   "iou": 0.0021824630004319456
+  },
+  {
+   "case": "Q1Q3T1_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.3551229547968868,
+   "iou": 0.2158963527593246
+  },
+  {
+   "case": "Q1Q3T1_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5836154046441168,
+   "iou": 0.4120458571476319
+  },
+  {
+   "case": "Q1Q3T1_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.4358949447844814,
+   "iou": 0.27868648805333557
+  },
+  {
+   "case": "Q1Q3T1_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6087253933267462,
+   "iou": 0.437530729308932
+  },
+  {
+   "case": "Q1Q3T1_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6723324545580686,
+   "iou": 0.5064012123112296
+  },
+  {
+   "case": "Q3Q6R8_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.13724578733294596,
+   "iou": 0.07367895689063572
+  },
+  {
+   "case": "Q3Q6R8_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6126095172650747,
+   "iou": 0.44155522535908864
+  },
+  {
+   "case": "Q3Q6R8_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.4170451403972987,
+   "iou": 0.26345990719025997
+  },
+  {
+   "case": "Q3Q6R8_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.4515596988167802,
+   "iou": 0.29162228499976844
+  },
+  {
+   "case": "Q3Q6R8_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5445770065075922,
+   "iou": 0.3741709516357404
+  },
+  {
+   "case": "Q3Q6R8_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5692517936453707,
+   "iou": 0.39787000334304407
+  },
+  {
+   "case": "Q4W5Z8_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.5212284350911538,
+   "iou": 0.3524739367863644
+  },
+  {
+   "case": "Q4W5Z8_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6198308400143262,
+   "iou": 0.44909773235388056
+  },
+  {
+   "case": "Q4W5Z8_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.45770237290129084,
+   "iou": 0.2967665675284069
+  },
+  {
+   "case": "Q4W5Z8_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.6955927825449849,
+   "iou": 0.5332635186595582
+  },
+  {
+   "case": "Q4W5Z8_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6423781729333514,
+   "iou": 0.47316429371300595
+  },
+  {
+   "case": "Q4W5Z8_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6503722690101306,
+   "iou": 0.4818901198281709
+  },
+  {
+   "case": "Q5V8W3_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.035247645092677,
+   "iou": 0.017939993813795237
+  },
+  {
+   "case": "Q5V8W3_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.7052443916208587,
+   "iou": 0.54469305794607
+  },
+  {
+   "case": "Q5V8W3_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.2566911879793395,
+   "iou": 0.14724367031783084
+  },
+  {
+   "case": "Q5V8W3_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.47282342571736363,
+   "iou": 0.30960625881749393
+  },
+  {
+   "case": "Q5V8W3_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.22165983070075923,
+   "iou": 0.12464422416331337
+  },
+  {
+   "case": "Q5V8W3_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5484842596191216,
+   "iou": 0.37787000468572196
+  },
+  {
+   "case": "R1R6Y8_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.21921072226358898,
+   "iou": 0.12309750794447231
+  },
+  {
+   "case": "R1R6Y8_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.7098359779879254,
+   "iou": 0.5501904919662084
+  },
+  {
+   "case": "R1R6Y8_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.40033314825097166,
+   "iou": 0.25026032627559874
+  },
+  {
+   "case": "R1R6Y8_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.35395821071218364,
+   "iou": 0.21503598086979842
+  },
+  {
+   "case": "R1R6Y8_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.49060930765885097,
+   "iou": 0.32503798396814587
+  },
+  {
+   "case": "R1R6Y8_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5217603315860051,
+   "iou": 0.3529605805706746
+  },
+  {
+   "case": "R2R7Z5_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.18735477559006972,
+   "iou": 0.10335987046282553
+  },
+  {
+   "case": "R2R7Z5_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.7464847411727945,
+   "iou": 0.595513086830079
+  },
+  {
+   "case": "R2R7Z5_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.8042048517520216,
+   "iou": 0.6725272743666035
+  },
+  {
+   "case": "R2R7Z5_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.43367884263621753,
+   "iou": 0.276877344468823
+  },
+  {
+   "case": "R2R7Z5_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.42557396989508894,
+   "iou": 0.27030420086914536
+  },
+  {
+   "case": "R2R7Z5_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.7703974488605428,
+   "iou": 0.6265418432538428
+  },
+  {
+   "case": "R3V5W7_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.2939806160306002,
+   "iou": 0.17231962238705328
+  },
+  {
+   "case": "R3V5W7_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4986619290709965,
+   "iou": 0.33214499700419414
+  },
+  {
+   "case": "R3V5W7_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.8256837985182424,
+   "iou": 0.7031188000952305
+  },
+  {
+   "case": "R3V5W7_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.4204681619496059,
+   "iou": 0.26619796563808873
+  },
+  {
+   "case": "R3V5W7_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.42700107769178014,
+   "iou": 0.27145668800916817
+  },
+  {
+   "case": "R3V5W7_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.7063035112317652,
+   "iou": 0.5459576626850529
+  },
+  {
+   "case": "R6V5W3_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0010995052226498076,
+   "iou": 0.00055005500550055
+  },
+  {
+   "case": "R6V5W3_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5606273581415995,
+   "iou": 0.38949424342105265
+  },
+  {
+   "case": "R6V5W3_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.2812947189097104,
+   "iou": 0.16366664023471572
+  },
+  {
+   "case": "R6V5W3_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.15877223578653646,
+   "iou": 0.0862317193301508
+  },
+  {
+   "case": "R6V5W3_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.44948583091294453,
+   "iou": 0.2898946942081814
+  },
+  {
+   "case": "R6V5W3_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.4988425925925926,
+   "iou": 0.3323053199691596
+  },
+  {
+   "case": "R8V0Y4_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.0,
+   "iou": 0.0
+  },
+  {
+   "case": "R8V0Y4_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6316430373140819,
+   "iou": 0.4616069158403254
+  },
+  {
+   "case": "R8V0Y4_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6959906578435189,
+   "iou": 0.5337313432835821
+  },
+  {
+   "case": "R8V0Y4_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.5325138778747026,
+   "iou": 0.3628748986760335
+  },
+  {
+   "case": "R8V0Y4_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4956820787160871,
+   "iou": 0.32950619792725055
+  },
+  {
+   "case": "R8V0Y4_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.6944409269342788,
+   "iou": 0.5319107662463628
+  },
+  {
+   "case": "T2Z1Z9_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.3762769580022701,
+   "iou": 0.2317371548409647
+  },
+  {
+   "case": "T2Z1Z9_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.7350009547450831,
+   "iou": 0.5810288612486415
+  },
+  {
+   "case": "T2Z1Z9_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.41340941512125534,
+   "iou": 0.26056464664628665
+  },
+  {
+   "case": "T2Z1Z9_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.43863359949235897,
+   "iou": 0.28092931892843837
+  },
+  {
+   "case": "T2Z1Z9_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5275532979296544,
+   "iou": 0.3582834592164754
+  },
+  {
+   "case": "T2Z1Z9_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5578549724891189,
+   "iou": 0.3868230738568419
+  },
+  {
+   "case": "V4W8Z5_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.3440751930177912,
+   "iou": 0.20778430975065884
+  },
+  {
+   "case": "V4W8Z5_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.5977269723800713,
+   "iou": 0.42625577231175193
+  },
+  {
+   "case": "V4W8Z5_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5779717887741473,
+   "iou": 0.40644185833409696
+  },
+  {
+   "case": "V4W8Z5_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.49707889038689385,
+   "iou": 0.3307418381493462
+  },
+  {
+   "case": "V4W8Z5_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4429053454093411,
+   "iou": 0.2844434306569343
+  },
+  {
+   "case": "V4W8Z5_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5138778220451528,
+   "iou": 0.34578437067155177
+  },
+  {
+   "case": "Y6Y9Z2_ED",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.43762344525703306,
+   "iou": 0.28010113434467676
+  },
+  {
+   "case": "Y6Y9Z2_ED",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.4302675405608682,
+   "iou": 0.27410246757247
+  },
+  {
+   "case": "Y6Y9Z2_ED",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.4302283334730723,
+   "iou": 0.27407064520723545
+  },
+  {
+   "case": "Y6Y9Z2_ES",
+   "label": 1,
+   "structure": "Right ventricle cavity",
+   "query_text": "Right ventricle cavity",
+   "dice": 0.5465893237388942,
+   "iou": 0.3760735576437304
+  },
+  {
+   "case": "Y6Y9Z2_ES",
+   "label": 2,
+   "structure": "Myocardium",
+   "query_text": "Myocardium",
+   "dice": 0.6778242677824268,
+   "iou": 0.5126582278481012
+  },
+  {
+   "case": "Y6Y9Z2_ES",
+   "label": 3,
+   "structure": "Left ventricle cavity",
+   "query_text": "Left Ventricle",
+   "dice": 0.5061129126467804,
+   "iou": 0.338789267898072
+  }
+ ]
+}

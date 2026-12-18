@@ -1,0 +1,21 @@
+{
+ "summary": {
+  "run_tag": "B1_MnMs",
+  "dice_pct": 84.94683890140277,
+  "by_structure": {
+   "Right ventricle cavity": [
+    85.75453065697704,
+    272
+   ],
+   "Myocardium": [
+    82.29173762546579,
+    272
+   ],
+   "Left ventricle cavity": [
+    86.79424842176549,
+    272
+   ]
+  },
+  "n_cases": 272
+ }
+}
