@@ -1,0 +1,1350 @@
+{
+ "medicalsam3|lesion|nnunet": {
+  "gain": 2.7827223745193406,
+  "ci": [
+   0.7118733965236875,
+   5.1086783512709655
+  ],
+  "n_units": 115,
+  "n_patients": 49
+ },
+ "medicalsam3|lesion|oracle": {
+  "gain": 10.221705608223704,
+  "ci": [
+   6.192865267505931,
+   14.61112835897445
+  ],
+  "n_units": 115,
+  "n_patients": 49
+ },
+ "medicalsam3|lesion|oracle-s0.5": {
+  "gain": 1.2674420340669998,
+  "ci": [
+   -0.672685653243549,
+   3.3279875877219705
+  ],
+  "n_units": 115,
+  "n_patients": 49
+ },
+ "medicalsam3|lesion|oracle-s0.75": {
+  "gain": 5.76429998004725,
+  "ci": [
+   2.8015514942246984,
+   9.155146379034985
+  ],
+  "n_units": 115,
+  "n_patients": 49
+ },
+ "medicalsam3|lesion|oracle-s1.5": {
+  "gain": 5.665949858095447,
+  "ci": [
+   1.8573508447671532,
+   9.726072106473854
+  ],
+  "n_units": 115,
+  "n_patients": 49
+ },
+ "medicalsam3|lesion|oracle-s2.0": {
+  "gain": 0.8557367898057205,
+  "ci": [
+   -2.7591552915257784,
+   4.179939239803272
+  ],
+  "n_units": 115,
+  "n_patients": 49
+ },
+ "medicalsam3|lesion|oracle-s3.0": {
+  "gain": -2.640386841169547,
+  "ci": [
+   -5.775751892813089,
+   -0.0825687898534614
+  ],
+  "n_units": 115,
+  "n_patients": 49
+ },
+ "medicalsam3|lesion|oracle-t0.25": {
+  "gain": 5.873892776008685,
+  "ci": [
+   2.798710609146928,
+   9.43569982116436
+  ],
+  "n_units": 115,
+  "n_patients": 49
+ },
+ "medicalsam3|lesion|oracle-t0.5": {
+  "gain": 1.7001114879741839,
+  "ci": [
+   -0.6510543394403935,
+   3.922891507578456
+  ],
+  "n_units": 115,
+  "n_patients": 49
+ },
+ "medicalsam3|lesion|oracle-t1.0": {
+  "gain": -3.2047887373649053,
+  "ci": [
+   -5.760235618003392,
+   -0.8776038574650283
+  ],
+  "n_units": 115,
+  "n_patients": 49
+ },
+ "medicalsam3|lesion|oracle|text 0-30": {
+  "gain": 12.628013885796076,
+  "ci": [
+   8.551705412794828,
+   16.89709797333507
+  ],
+  "n_units": 98,
+  "n_patients": 47,
+  "relative_pct": 259.5276613807108
+ },
+ "medicalsam3|lesion|oracle|text 30-101": {
+  "gain": -3.649953874252324,
+  "ci": [
+   -11.1938034574666,
+   4.652825571947161
+  ],
+  "n_units": 17,
+  "n_patients": 15,
+  "relative_pct": -6.840195213868739
+ },
+ "medicalsam3|lesion|oracle-s0.75|text 0-30": {
+  "gain": 7.532539450210202,
+  "ci": [
+   4.582929756058763,
+   10.814812563716027
+  ],
+  "n_units": 98,
+  "n_patients": 47,
+  "relative_pct": 154.80679427901669
+ },
+ "medicalsam3|lesion|oracle-s0.75|text 30-101": {
+  "gain": -4.429080495009771,
+  "ci": [
+   -11.210198515379071,
+   2.6997020532454474
+  ],
+  "n_units": 17,
+  "n_patients": 15,
+  "relative_pct": -8.30031727730016
+ },
+ "medicalsam3|lesion|oracle-s1.5|text 0-30": {
+  "gain": 8.898163863321768,
+  "ci": [
+   5.761551517229759,
+   12.575859590879215
+  ],
+  "n_units": 98,
+  "n_patients": 47,
+  "relative_pct": 182.87275251001745
+ },
+ "medicalsam3|lesion|oracle-s1.5|text 30-101": {
+  "gain": -12.966813230856285,
+  "ci": [
+   -21.670630671252425,
+   -3.225063742098702
+  ],
+  "n_units": 17,
+  "n_patients": 15,
+  "relative_pct": -24.30045333627726
+ },
+ "medicalsam3|lesion|oracle-t0.25|text 0-30": {
+  "gain": 8.338254890235229,
+  "ci": [
+   5.505878918660334,
+   11.624627499143037
+  ],
+  "n_units": 98,
+  "n_patients": 47,
+  "relative_pct": 171.36564872589264
+ },
+ "medicalsam3|lesion|oracle-t0.25|text 30-101": {
+  "gain": -8.332430000120794,
+  "ci": [
+   -15.628814654674944,
+   -0.5617032618550986
+  ],
+  "n_units": 17,
+  "n_patients": 15,
+  "relative_pct": -15.615388514573434
+ },
+ "medicalsam3|lesion|oracle-s3.0|text 0-30": {
+  "gain": 0.752119425267556,
+  "ci": [
+   -0.46574015011963193,
+   1.970494554814909
+  ],
+  "n_units": 98,
+  "n_patients": 47,
+  "relative_pct": 15.457363072608619
+ },
+ "medicalsam3|lesion|oracle-s3.0|text 30-101": {
+  "gain": -22.19718767121873,
+  "ci": [
+   -32.58265529311965,
+   -11.39203298694152
+  ],
+  "n_units": 17,
+  "n_patients": 15,
+  "relative_pct": -41.598634421405905
+ },
+ "medicalsam3|cardiac|nnunet": {
+  "gain": 0.6630528350227236,
+  "ci": [
+   0.3497665243083911,
+   1.011906959476741
+  ],
+  "n_units": 273,
+  "n_patients": 91
+ },
+ "medicalsam3|cardiac|oracle": {
+  "gain": 1.0135113490933898,
+  "ci": [
+   0.6586758788456912,
+   1.4089943162967744
+  ],
+  "n_units": 273,
+  "n_patients": 91
+ },
+ "medicalsam3|cardiac|oracle-s0.5": {
+  "gain": -5.418071029921736,
+  "ci": [
+   -6.479936616007927,
+   -4.388701104412919
+  ],
+  "n_units": 273,
+  "n_patients": 91
+ },
+ "medicalsam3|cardiac|oracle-s0.75": {
+  "gain": -6.475126921905043,
+  "ci": [
+   -7.588784103956222,
+   -5.405875858086864
+  ],
+  "n_units": 273,
+  "n_patients": 91
+ },
+ "medicalsam3|cardiac|oracle-s1.5": {
+  "gain": -5.469482536383129,
+  "ci": [
+   -6.449191612070891,
+   -4.540210390680193
+  ],
+  "n_units": 273,
+  "n_patients": 91
+ },
+ "medicalsam3|cardiac|oracle-s2.0": {
+  "gain": -10.731817330848765,
+  "ci": [
+   -12.08430368769281,
+   -9.41757366451403
+  ],
+  "n_units": 273,
+  "n_patients": 91
+ },
+ "medicalsam3|cardiac|oracle-s3.0": {
+  "gain": -20.970880703803935,
+  "ci": [
+   -22.814081146701266,
+   -19.140671436800183
+  ],
+  "n_units": 273,
+  "n_patients": 91
+ },
+ "medicalsam3|cardiac|oracle-t0.25": {
+  "gain": -3.66061021144693,
+  "ci": [
+   -4.416897387660485,
+   -2.9312211818982927
+  ],
+  "n_units": 273,
+  "n_patients": 91
+ },
+ "medicalsam3|cardiac|oracle-t0.5": {
+  "gain": -7.189026873511688,
+  "ci": [
+   -8.223167838218602,
+   -6.210690135050418
+  ],
+  "n_units": 273,
+  "n_patients": 91
+ },
+ "medicalsam3|cardiac|oracle-t1.0": {
+  "gain": -13.59378172709364,
+  "ci": [
+   -14.862809953468911,
+   -12.359083319961481
+  ],
+  "n_units": 273,
+  "n_patients": 91
+ },
+ "medicalsam3|cardiac|oracle|text 0-10": {
+  "gain": 2.728987904070703,
+  "ci": [
+   -0.0014600277779917015,
+   7.41668663028343
+  ],
+  "n_units": 4,
+  "n_patients": 4,
+  "relative_pct": 42.49965292081097
+ },
+ "medicalsam3|cardiac|oracle|text 10-30": {
+  "gain": 0.6782209498358439,
+  "ci": [
+   -0.18369181949404823,
+   1.6185792770153618
+  ],
+  "n_units": 36,
+  "n_patients": 30,
+  "relative_pct": 2.941800694139778
+ },
+ "medicalsam3|cardiac|oracle|text 30-60": {
+  "gain": 1.1562093578205435,
+  "ci": [
+   0.40720471018323967,
+   1.9540228218744164
+  ],
+  "n_units": 86,
+  "n_patients": 63,
+  "relative_pct": 2.5958926066041976
+ },
+ "medicalsam3|cardiac|oracle|text 60-80": {
+  "gain": 1.455159248331107,
+  "ci": [
+   0.765789705608197,
+   2.2731915283547073
+  ],
+  "n_units": 75,
+  "n_patients": 57,
+  "relative_pct": 2.0680052160712648
+ },
+ "medicalsam3|cardiac|oracle|text 80-101": {
+  "gain": 0.45535755687114526,
+  "ci": [
+   0.24917977943637468,
+   0.6662981602125783
+  ],
+  "n_units": 72,
+  "n_patients": 51,
+  "relative_pct": 0.5137292457355069
+ },
+ "medicalsam3|cardiac|oracle-s0.75|text 0-10": {
+  "gain": 1.5281881218833602,
+  "ci": [
+   0.04999751313058676,
+   3.6710123008394264
+  ],
+  "n_units": 4,
+  "n_patients": 4,
+  "relative_pct": 23.79910320630945
+ },
+ "medicalsam3|cardiac|oracle-s0.75|text 10-30": {
+  "gain": -1.309028057481702,
+  "ci": [
+   -2.40430603641597,
+   -0.29449593812682795
+  ],
+  "n_units": 36,
+  "n_patients": 30,
+  "relative_pct": -5.677942636658724
+ },
+ "medicalsam3|cardiac|oracle-s0.75|text 30-60": {
+  "gain": -3.110077918182228,
+  "ci": [
+   -4.5582425342441955,
+   -1.5958868390902774
+  ],
+  "n_units": 86,
+  "n_patients": 63,
+  "relative_pct": -6.982669893790383
+ },
+ "medicalsam3|cardiac|oracle-s0.75|text 60-80": {
+  "gain": -9.41183949170941,
+  "ci": [
+   -11.315702210102595,
+   -7.540880109974164
+  ],
+  "n_units": 75,
+  "n_patients": 57,
+  "relative_pct": -13.375672239312049
+ },
+ "medicalsam3|cardiac|oracle-s0.75|text 80-101": {
+  "gain": -10.463093461894331,
+  "ci": [
+   -12.653509803110552,
+   -8.592175629000984
+  ],
+  "n_units": 72,
+  "n_patients": 51,
+  "relative_pct": -11.804343709969734
+ },
+ "medicalsam3|cardiac|oracle-s1.5|text 0-10": {
+  "gain": 2.319864079661574,
+  "ci": [
+   -0.15475464288424456,
+   6.262993867592417
+  ],
+  "n_units": 4,
+  "n_patients": 4,
+  "relative_pct": 36.128199052112436
+ },
+ "medicalsam3|cardiac|oracle-s1.5|text 10-30": {
+  "gain": -0.8633896980521883,
+  "ci": [
+   -1.785813550602863,
+   0.07905656560486944
+  ],
+  "n_units": 36,
+  "n_patients": 30,
+  "relative_pct": -3.744974869410656
+ },
+ "medicalsam3|cardiac|oracle-s1.5|text 30-60": {
+  "gain": -2.8430864803717695,
+  "ci": [
+   -4.2140147642010755,
+   -1.4493044100415122
+  ],
+  "n_units": 86,
+  "n_patients": 63,
+  "relative_pct": -6.38322733198198
+ },
+ "medicalsam3|cardiac|oracle-s1.5|text 60-80": {
+  "gain": -7.150733478667646,
+  "ci": [
+   -8.746778580294539,
+   -5.461532955368033
+  ],
+  "n_units": 75,
+  "n_patients": 57,
+  "relative_pct": -10.162292649124065
+ },
+ "medicalsam3|cardiac|oracle-s1.5|text 80-101": {
+  "gain": -9.591051547351611,
+  "ci": [
+   -11.83627322603644,
+   -7.377471959209867
+  ],
+  "n_units": 72,
+  "n_patients": 51,
+  "relative_pct": -10.820515884456013
+ },
+ "medicalsam3|cardiac|oracle-t0.25|text 0-10": {
+  "gain": 0.9208932625545505,
+  "ci": [
+   0.12006990895188441,
+   1.7217166161572166
+  ],
+  "n_units": 4,
+  "n_patients": 4,
+  "relative_pct": 14.341450168138108
+ },
+ "medicalsam3|cardiac|oracle-t0.25|text 10-30": {
+  "gain": -0.8619009610981174,
+  "ci": [
+   -2.0861274961471783,
+   0.3024864808046509
+  ],
+  "n_units": 36,
+  "n_patients": 30,
+  "relative_pct": -3.7385174348446233
+ },
+ "medicalsam3|cardiac|oracle-t0.25|text 30-60": {
+  "gain": -2.54888352029905,
+  "ci": [
+   -3.6663130470554792,
+   -1.4271964196870681
+  ],
+  "n_units": 86,
+  "n_patients": 63,
+  "relative_pct": -5.722690134520222
+ },
+ "medicalsam3|cardiac|oracle-t0.25|text 60-80": {
+  "gain": -4.624873800425778,
+  "ci": [
+   -6.2087940512651905,
+   -3.1527306081247453
+  ],
+  "n_units": 75,
+  "n_patients": 57,
+  "relative_pct": -6.572657359612635
+ },
+ "medicalsam3|cardiac|oracle-t0.25|text 80-101": {
+  "gain": -5.6379473388617525,
+  "ci": [
+   -7.177980681096241,
+   -4.199293126178784
+  ],
+  "n_units": 72,
+  "n_patients": 51,
+  "relative_pct": -6.3606684245926735
+ },
+ "medicalsam3|cardiac|oracle-s3.0|text 0-10": {
+  "gain": -0.5990805821802865,
+  "ci": [
+   -2.1818197554422745,
+   0.9836585910817015
+  ],
+  "n_units": 4,
+  "n_patients": 4,
+  "relative_pct": -9.329728716012626
+ },
+ "medicalsam3|cardiac|oracle-s3.0|text 10-30": {
+  "gain": -6.439082819500589,
+  "ci": [
+   -8.194949715945368,
+   -4.684845465858255
+  ],
+  "n_units": 36,
+  "n_patients": 30,
+  "relative_pct": -27.929686207150013
+ },
+ "medicalsam3|cardiac|oracle-s3.0|text 30-60": {
+  "gain": -16.778072695966422,
+  "ci": [
+   -19.31327030303165,
+   -14.387566346740325
+  ],
+  "n_units": 86,
+  "n_patients": 63,
+  "relative_pct": -37.66971316217895
+ },
+ "medicalsam3|cardiac|oracle-s3.0|text 60-80": {
+  "gain": -27.93058584963397,
+  "ci": [
+   -31.727351567890032,
+   -24.245885512981737
+  ],
+  "n_units": 75,
+  "n_patients": 57,
+  "relative_pct": -39.69366053317791
+ },
+ "medicalsam3|cardiac|oracle-s3.0|text 80-101": {
+  "gain": -27.126929690723205,
+  "ci": [
+   -30.565764852362726,
+   -23.611801682667753
+  ],
+  "n_units": 72,
+  "n_patients": 51,
+  "relative_pct": -30.60429528147453
+ },
+ "medicalsam3|retina|nnunet-best": {
+  "gain": -6.119983483524375,
+  "ci": [
+   -10.683813834167136,
+   -1.0972271806939737
+  ],
+  "n_units": 48,
+  "n_patients": 34
+ },
+ "medicalsam3|retina|gt-best": {
+  "gain": -6.162464205445805,
+  "ci": [
+   -9.59239526142338,
+   -2.959179412259459
+  ],
+  "n_units": 48,
+  "n_patients": 34
+ },
+ "medicalsam3|retina|gt-best-s0.5": {
+  "gain": -10.068781753169226,
+  "ci": [
+   -15.29952545977438,
+   -4.617394741763836
+  ],
+  "n_units": 48,
+  "n_patients": 34
+ },
+ "medicalsam3|retina|gt-best-s0.75": {
+  "gain": -8.70604459805128,
+  "ci": [
+   -13.06076201093801,
+   -4.484826890289955
+  ],
+  "n_units": 48,
+  "n_patients": 34
+ },
+ "medicalsam3|retina|gt-best-s1.5": {
+  "gain": -6.829522943702824,
+  "ci": [
+   -10.858400454795943,
+   -2.981707311472876
+  ],
+  "n_units": 48,
+  "n_patients": 34
+ },
+ "medicalsam3|retina|gt-best-s2.0": {
+  "gain": -9.242992886361865,
+  "ci": [
+   -12.810058459818782,
+   -5.20075114233503
+  ],
+  "n_units": 48,
+  "n_patients": 34
+ },
+ "medicalsam3|retina|gt-best-s3.0": {
+  "gain": -32.925344213678535,
+  "ci": [
+   -37.03023723961771,
+   -27.520036145905827
+  ],
+  "n_units": 48,
+  "n_patients": 34
+ },
+ "medicalsam3|retina|gt-best-t0.25": {
+  "gain": -7.6862351849051045,
+  "ci": [
+   -11.734723903852794,
+   -3.3299672561146703
+  ],
+  "n_units": 48,
+  "n_patients": 34
+ },
+ "medicalsam3|retina|gt-best-t0.5": {
+  "gain": -11.11120099139766,
+  "ci": [
+   -15.477533266992516,
+   -6.16986714134596
+  ],
+  "n_units": 48,
+  "n_patients": 34
+ },
+ "medicalsam3|retina|gt-best-t1.0": {
+  "gain": -17.061470213581526,
+  "ci": [
+   -22.555690192015863,
+   -11.659013662527892
+  ],
+  "n_units": 48,
+  "n_patients": 34
+ },
+ "medicalsam3|retina|nnunet-top4": {
+  "gain": -17.09521496997952,
+  "ci": [
+   -21.84572334141259,
+   -12.727940778161322
+  ],
+  "n_units": 48,
+  "n_patients": 34
+ },
+ "medicalsam3|retina|nnunet-all": {
+  "gain": -39.981362909464806,
+  "ci": [
+   -43.36316454662893,
+   -35.52317023408452
+  ],
+  "n_units": 48,
+  "n_patients": 34
+ },
+ "medicalsam3|retina|nnunet-whole": {
+  "gain": -48.46641111990305,
+  "ci": [
+   -53.7653041933186,
+   -42.685544550101305
+  ],
+  "n_units": 48,
+  "n_patients": 34
+ },
+ "medicalsam3|retina|gt-top4": {
+  "gain": -14.80776470799733,
+  "ci": [
+   -18.968849264773404,
+   -10.49018204638247
+  ],
+  "n_units": 48,
+  "n_patients": 34
+ },
+ "medicalsam3|retina|gt-all": {
+  "gain": -39.44139653364923,
+  "ci": [
+   -42.85494211359254,
+   -34.675262972558976
+  ],
+  "n_units": 48,
+  "n_patients": 34
+ },
+ "medicalsam3|retina|gt-whole": {
+  "gain": -34.5061865200599,
+  "ci": [
+   -42.393063856433095,
+   -25.607482046743637
+  ],
+  "n_units": 48,
+  "n_patients": 34
+ },
+ "medsam3v1|lesion|nnunet": {
+  "gain": 2.5093615564928995,
+  "ci": [
+   1.1890096694795416,
+   4.0844364349120665
+  ],
+  "n_units": 115,
+  "n_patients": 49
+ },
+ "medsam3v1|lesion|oracle": {
+  "gain": 3.12385004423532,
+  "ci": [
+   1.8712753028130842,
+   4.560864468547833
+  ],
+  "n_units": 115,
+  "n_patients": 49
+ },
+ "medsam3v1|lesion|oracle-s0.5": {
+  "gain": 0.7588946402082776,
+  "ci": [
+   0.26553387739333856,
+   1.315543057538921
+  ],
+  "n_units": 115,
+  "n_patients": 49
+ },
+ "medsam3v1|lesion|oracle-s0.75": {
+  "gain": 1.7560382674446338,
+  "ci": [
+   0.7781933769954972,
+   2.8337243590608447
+  ],
+  "n_units": 115,
+  "n_patients": 49
+ },
+ "medsam3v1|lesion|oracle-s1.5": {
+  "gain": 1.5208792693694166,
+  "ci": [
+   0.3048488585725184,
+   2.9066197564056333
+  ],
+  "n_units": 115,
+  "n_patients": 49
+ },
+ "medsam3v1|lesion|oracle-s2.0": {
+  "gain": 0.87074470449173,
+  "ci": [
+   -0.065784824505868,
+   1.911949321153234
+  ],
+  "n_units": 115,
+  "n_patients": 49
+ },
+ "medsam3v1|lesion|oracle-s3.0": {
+  "gain": 0.6368929413886296,
+  "ci": [
+   -0.16008245465243637,
+   1.4165125184513918
+  ],
+  "n_units": 115,
+  "n_patients": 49
+ },
+ "medsam3v1|lesion|oracle-t0.25": {
+  "gain": 1.608236507074638,
+  "ci": [
+   0.7184606545081186,
+   2.576596304304366
+  ],
+  "n_units": 115,
+  "n_patients": 49
+ },
+ "medsam3v1|lesion|oracle-t0.5": {
+  "gain": 0.4315232938958735,
+  "ci": [
+   -0.2428847478184629,
+   1.0188640542269465
+  ],
+  "n_units": 115,
+  "n_patients": 49
+ },
+ "medsam3v1|lesion|oracle-t1.0": {
+  "gain": -0.10038895928743459,
+  "ci": [
+   -0.5701698729192808,
+   0.356719459350791
+  ],
+  "n_units": 115,
+  "n_patients": 49
+ },
+ "medsam3v1|lesion|oracle|text 0-30": {
+  "gain": 3.197563296820109,
+  "ci": [
+   1.8438866120689186,
+   4.720902130705274
+  ],
+  "n_units": 111,
+  "n_patients": 48,
+  "relative_pct": 89.43576189587067
+ },
+ "medsam3v1|lesion|oracle|text 30-101": {
+  "gain": 1.0783072850074076,
+  "ci": [
+   -2.13652758725736,
+   4.577749079885426
+  ],
+  "n_units": 4,
+  "n_patients": 4,
+  "relative_pct": 2.15363080017136
+ },
+ "medsam3v1|lesion|oracle-s0.75|text 0-30": {
+  "gain": 1.8823753247620847,
+  "ci": [
+   0.9067438550593573,
+   2.946534243010571
+  ],
+  "n_units": 111,
+  "n_patients": 48,
+  "relative_pct": 52.649988668404234
+ },
+ "medsam3v1|lesion|oracle-s0.75|text 30-101": {
+  "gain": -1.74981507311462,
+  "ci": [
+   -10.912245090427849,
+   5.325064103143694
+  ],
+  "n_units": 4,
+  "n_patients": 4,
+  "relative_pct": -3.494788256056211
+ },
+ "medsam3v1|lesion|oracle-s1.5|text 0-30": {
+  "gain": 1.4908839030271523,
+  "ci": [
+   0.21353841265430043,
+   2.851167485445811
+  ],
+  "n_units": 111,
+  "n_patients": 48,
+  "relative_pct": 41.699983827724104
+ },
+ "medsam3v1|lesion|oracle-s1.5|text 30-101": {
+  "gain": 2.353250685367244,
+  "ci": [
+   -0.039123572480511015,
+   5.072604178343653
+  ],
+  "n_units": 4,
+  "n_patients": 4,
+  "relative_pct": 4.699989721850431
+ },
+ "medsam3v1|lesion|oracle-t0.25|text 0-30": {
+  "gain": 1.8137786953028148,
+  "ci": [
+   0.853275628322379,
+   2.8476952744548294
+  ],
+  "n_units": 111,
+  "n_patients": 48,
+  "relative_pct": 50.73134273408306
+ },
+ "medsam3v1|lesion|oracle-t0.25|text 30-101": {
+  "gain": -4.095559216257259,
+  "ci": [
+   -15.058066446846661,
+   4.154187487711937
+  ],
+  "n_units": 4,
+  "n_patients": 4,
+  "relative_pct": -8.179785664711257
+ },
+ "medsam3v1|lesion|oracle-s3.0|text 0-30": {
+  "gain": 0.6603483625282872,
+  "ci": [
+   -0.1916671085249373,
+   1.4416780779629272
+  ],
+  "n_units": 111,
+  "n_patients": 48,
+  "relative_pct": 18.469926452477214
+ },
+ "medsam3v1|lesion|oracle-s3.0|text 30-101": {
+  "gain": -0.013994995236868313,
+  "ci": [
+   -1.1482102071814104,
+   1.2507630089120694
+  ],
+  "n_units": 4,
+  "n_patients": 4,
+  "relative_pct": -0.02795126510729641
+ },
+ "medsam3v1|cardiac|nnunet": {
+  "gain": 3.7411697556095773,
+  "ci": [
+   2.409639078533536,
+   5.21426408751894
+  ],
+  "n_units": 273,
+  "n_patients": 91
+ },
+ "medsam3v1|cardiac|oracle": {
+  "gain": 3.3686098088991088,
+  "ci": [
+   2.03615290137183,
+   4.829154153450521
+  ],
+  "n_units": 273,
+  "n_patients": 91
+ },
+ "medsam3v1|cardiac|oracle-s0.5": {
+  "gain": -2.659251722435247,
+  "ci": [
+   -4.0455493185216325,
+   -1.2521792784908536
+  ],
+  "n_units": 273,
+  "n_patients": 91
+ },
+ "medsam3v1|cardiac|oracle-s0.75": {
+  "gain": -0.08620232270274136,
+  "ci": [
+   -1.6125554687053694,
+   1.473189774946333
+  ],
+  "n_units": 273,
+  "n_patients": 91
+ },
+ "medsam3v1|cardiac|oracle-s1.5": {
+  "gain": -1.1285918480889214,
+  "ci": [
+   -2.2903996002190006,
+   0.09928451644321559
+  ],
+  "n_units": 273,
+  "n_patients": 91
+ },
+ "medsam3v1|cardiac|oracle-s2.0": {
+  "gain": -2.1098125891807253,
+  "ci": [
+   -3.3437757000364603,
+   -0.9526291132605393
+  ],
+  "n_units": 273,
+  "n_patients": 91
+ },
+ "medsam3v1|cardiac|oracle-s3.0": {
+  "gain": -0.4191441185477332,
+  "ci": [
+   -1.5244271139106758,
+   0.7985626876525055
+  ],
+  "n_units": 273,
+  "n_patients": 91
+ },
+ "medsam3v1|cardiac|oracle-t0.25": {
+  "gain": 0.9806058945622913,
+  "ci": [
+   0.12344381358941599,
+   1.8837365543426279
+  ],
+  "n_units": 273,
+  "n_patients": 91
+ },
+ "medsam3v1|cardiac|oracle-t0.5": {
+  "gain": 0.15434440918842232,
+  "ci": [
+   -0.8239205649351418,
+   1.2357050017189188
+  ],
+  "n_units": 273,
+  "n_patients": 91
+ },
+ "medsam3v1|cardiac|oracle-t1.0": {
+  "gain": -0.7770113292696633,
+  "ci": [
+   -1.934529566825914,
+   0.3869891123199272
+  ],
+  "n_units": 273,
+  "n_patients": 91
+ },
+ "medsam3v1|cardiac|oracle|text 0-10": {
+  "gain": 14.32290929926972,
+  "ci": [
+   8.872397343145511,
+   20.61314892198342
+  ],
+  "n_units": 50,
+  "n_patients": 48,
+  "relative_pct": 2005.9512948811541
+ },
+ "medsam3v1|cardiac|oracle|text 10-30": {
+  "gain": 6.129297391032268,
+  "ci": [
+   2.136280434182925,
+   10.44857675831149
+  ],
+  "n_units": 24,
+  "n_patients": 20,
+  "relative_pct": 26.847949856651557
+ },
+ "medsam3v1|cardiac|oracle|text 30-60": {
+  "gain": 1.0261905032044083,
+  "ci": [
+   0.0506883024327219,
+   1.9791957350595049
+  ],
+  "n_units": 147,
+  "n_patients": 82,
+  "relative_pct": 2.2134330333912313
+ },
+ "medsam3v1|cardiac|oracle|text 60-80": {
+  "gain": -1.6354342991085828,
+  "ci": [
+   -3.2337541873563094,
+   -0.02789444901202333
+  ],
+  "n_units": 44,
+  "n_patients": 44,
+  "relative_pct": -2.353159306767186
+ },
+ "medsam3v1|cardiac|oracle|text 80-101": {
+  "gain": -2.81362741613426,
+  "ci": [
+   -8.523155273715982,
+   0.09976851749137074
+  ],
+  "n_units": 8,
+  "n_patients": 8,
+  "relative_pct": -3.2637028117361373
+ },
+ "medsam3v1|cardiac|oracle-s0.75|text 0-10": {
+  "gain": 4.026412610172166,
+  "ci": [
+   0.6952978259256157,
+   8.45203863753556
+  ],
+  "n_units": 50,
+  "n_patients": 48,
+  "relative_pct": 563.9069144641218
+ },
+ "medsam3v1|cardiac|oracle-s0.75|text 10-30": {
+  "gain": 1.7851419221131017,
+  "ci": [
+   -1.4730585291360057,
+   4.759215103909824
+  ],
+  "n_units": 24,
+  "n_patients": 20,
+  "relative_pct": 7.819395561067306
+ },
+ "medsam3v1|cardiac|oracle-s0.75|text 30-60": {
+  "gain": -0.3119659979211662,
+  "ci": [
+   -2.331270098466076,
+   1.5143514572208752
+  ],
+  "n_units": 147,
+  "n_patients": 82,
+  "relative_pct": -0.6728924531432979
+ },
+ "medsam3v1|cardiac|oracle-s0.75|text 60-80": {
+  "gain": -4.1511435901234455,
+  "ci": [
+   -7.612302639320384,
+   -1.1877991630668827
+  ],
+  "n_units": 44,
+  "n_patients": 44,
+  "relative_pct": -5.9729101793635415
+ },
+ "medsam3v1|cardiac|oracle-s0.75|text 80-101": {
+  "gain": -4.898493884666019,
+  "ci": [
+   -10.855743608986808,
+   -0.9275869487004931
+  ],
+  "n_units": 8,
+  "n_patients": 8,
+  "relative_pct": -5.682070118090534
+ },
+ "medsam3v1|cardiac|oracle-s1.5|text 0-10": {
+  "gain": 5.720901934708515,
+  "ci": [
+   2.180011706889578,
+   9.87945222469106
+  ],
+  "n_units": 50,
+  "n_patients": 48,
+  "relative_pct": 801.2234389002074
+ },
+ "medsam3v1|cardiac|oracle-s1.5|text 10-30": {
+  "gain": 0.6858521838379811,
+  "ci": [
+   -3.389583430364472,
+   4.19184682057027
+  ],
+  "n_units": 24,
+  "n_patients": 20,
+  "relative_pct": 3.004214653982702
+ },
+ "medsam3v1|cardiac|oracle-s1.5|text 30-60": {
+  "gain": -0.8179589524609319,
+  "ci": [
+   -2.1667974249588746,
+   0.4533341007755558
+  ],
+  "n_units": 147,
+  "n_patients": 82,
+  "relative_pct": -1.7642897295206006
+ },
+ "medsam3v1|cardiac|oracle-s1.5|text 60-80": {
+  "gain": -7.614518485259537,
+  "ci": [
+   -10.744154690267493,
+   -4.810498418593602
+  ],
+  "n_units": 44,
+  "n_patients": 44,
+  "relative_pct": -10.956218204489057
+ },
+ "medsam3v1|cardiac|oracle-s1.5|text 80-101": {
+  "gain": -19.41654303907953,
+  "ci": [
+   -32.12037304928277,
+   -7.991202294608779
+  ],
+  "n_units": 8,
+  "n_patients": 8,
+  "relative_pct": -22.52246539376759
+ },
+ "medsam3v1|cardiac|oracle-t0.25|text 0-10": {
+  "gain": 2.6642128621089403,
+  "ci": [
+   0.516331077815242,
+   5.262505285904582
+  ],
+  "n_units": 50,
+  "n_patients": 48,
+  "relative_pct": 373.12819127179296
+ },
+ "medsam3v1|cardiac|oracle-t0.25|text 10-30": {
+  "gain": 4.154841167644702,
+  "ci": [
+   1.7895382485775158,
+   6.9617631122957695
+  ],
+  "n_units": 24,
+  "n_patients": 20,
+  "relative_pct": 18.19930739443041
+ },
+ "medsam3v1|cardiac|oracle-t0.25|text 30-60": {
+  "gain": 1.0798030954191424,
+  "ci": [
+   -0.10457312132651947,
+   2.401048141353594
+  ],
+  "n_units": 147,
+  "n_patients": 82,
+  "relative_pct": 2.3290722663048777
+ },
+ "medsam3v1|cardiac|oracle-t0.25|text 60-80": {
+  "gain": -1.9146919743384678,
+  "ci": [
+   -3.7680941238782184,
+   -0.3534842387088042
+  ],
+  "n_units": 44,
+  "n_patients": 44,
+  "relative_pct": -2.754971716970124
+ },
+ "medsam3v1|cardiac|oracle-t0.25|text 80-101": {
+  "gain": -4.963253758641965,
+  "ci": [
+   -11.375003908704327,
+   -0.29334047404951563
+  ],
+  "n_units": 8,
+  "n_patients": 8,
+  "relative_pct": -5.757189155377057
+ },
+ "medsam3v1|cardiac|oracle-s3.0|text 0-10": {
+  "gain": 4.366191251704851,
+  "ci": [
+   0.7116016644319377,
+   9.263791917765301
+  ],
+  "n_units": 50,
+  "n_patients": 48,
+  "relative_pct": 611.4935738301908
+ },
+ "medsam3v1|cardiac|oracle-s3.0|text 10-30": {
+  "gain": -0.8782339057863918,
+  "ci": [
+   -4.253933961803047,
+   2.2466746851132413
+  ],
+  "n_units": 24,
+  "n_patients": 20,
+  "relative_pct": -3.8468976720663353
+ },
+ "medsam3v1|cardiac|oracle-s3.0|text 30-60": {
+  "gain": -0.5007225737707927,
+  "ci": [
+   -1.8256614810255103,
+   0.8471157580014106
+  ],
+  "n_units": 147,
+  "n_patients": 82,
+  "relative_pct": -1.0800293726048869
+ },
+ "medsam3v1|cardiac|oracle-s3.0|text 60-80": {
+  "gain": -3.989197448358533,
+  "ci": [
+   -7.364369096509005,
+   -1.2069974411256705
+  ],
+  "n_units": 44,
+  "n_patients": 44,
+  "relative_pct": -5.739892521059044
+ },
+ "medsam3v1|cardiac|oracle-s3.0|text 80-101": {
+  "gain": -7.815923392227303,
+  "ci": [
+   -24.015573896252853,
+   0.3797292207617069
+  ],
+  "n_units": 8,
+  "n_patients": 8,
+  "relative_pct": -9.066179482489543
+ },
+ "medsam3v1|retina|nnunet-best": {
+  "gain": 0.9274278581292852,
+  "ci": [
+   -1.7377717787832359,
+   3.381744136441713
+  ],
+  "n_units": 48,
+  "n_patients": 34
+ },
+ "medsam3v1|retina|gt-best": {
+  "gain": 0.7957227220873017,
+  "ci": [
+   -1.6841470053916188,
+   3.1377303355223143
+  ],
+  "n_units": 48,
+  "n_patients": 34
+ },
+ "medsam3v1|retina|gt-best-s0.5": {
+  "gain": 2.704363607629627,
+  "ci": [
+   0.7645255301049599,
+   5.27150159056435
+  ],
+  "n_units": 48,
+  "n_patients": 34
+ },
+ "medsam3v1|retina|gt-best-s0.75": {
+  "gain": 2.336062624374317,
+  "ci": [
+   0.7185048911172673,
+   4.393968942349194
+  ],
+  "n_units": 48,
+  "n_patients": 34
+ },
+ "medsam3v1|retina|gt-best-s1.5": {
+  "gain": 0.4748786176158238,
+  "ci": [
+   -1.4723850988045804,
+   2.5946195166889585
+  ],
+  "n_units": 48,
+  "n_patients": 34
+ },
+ "medsam3v1|retina|gt-best-s2.0": {
+  "gain": -0.9418013985032682,
+  "ci": [
+   -2.8718294279105465,
+   0.9574181120593154
+  ],
+  "n_units": 48,
+  "n_patients": 34
+ },
+ "medsam3v1|retina|gt-best-s3.0": {
+  "gain": -1.6817411001731497,
+  "ci": [
+   -3.6218161011628967,
+   0.29370415620414986
+  ],
+  "n_units": 48,
+  "n_patients": 34
+ },
+ "medsam3v1|retina|gt-best-t0.25": {
+  "gain": 1.140416880727897,
+  "ci": [
+   -0.5392214356493461,
+   3.5015127803798447
+  ],
+  "n_units": 48,
+  "n_patients": 34
+ },
+ "medsam3v1|retina|gt-best-t0.5": {
+  "gain": 0.45176280569440475,
+  "ci": [
+   -1.6116166007142465,
+   2.767733603930563
+  ],
+  "n_units": 48,
+  "n_patients": 34
+ },
+ "medsam3v1|retina|gt-best-t1.0": {
+  "gain": -0.19742394400607924,
+  "ci": [
+   -1.3878005178074269,
+   0.9500519390637788
+  ],
+  "n_units": 48,
+  "n_patients": 34
+ },
+ "medsam3v1|retina|nnunet-top4": {
+  "gain": -2.6751433543733985,
+  "ci": [
+   -4.646565363323559,
+   -0.467343234751193
+  ],
+  "n_units": 48,
+  "n_patients": 34
+ },
+ "medsam3v1|retina|nnunet-all": {
+  "gain": -13.200634830827306,
+  "ci": [
+   -16.387936218957115,
+   -10.047265152678259
+  ],
+  "n_units": 48,
+  "n_patients": 34
+ },
+ "medsam3v1|retina|nnunet-whole": {
+  "gain": -1.9408069870772653,
+  "ci": [
+   -3.5609932672958706,
+   -0.6444138812616539
+  ],
+  "n_units": 48,
+  "n_patients": 34
+ },
+ "medsam3v1|retina|gt-top4": {
+  "gain": -2.842307558799869,
+  "ci": [
+   -5.194731991245452,
+   -0.1866393672139924
+  ],
+  "n_units": 48,
+  "n_patients": 34
+ },
+ "medsam3v1|retina|gt-all": {
+  "gain": -12.809787165144803,
+  "ci": [
+   -15.913915855035718,
+   -9.584877458912446
+  ],
+  "n_units": 48,
+  "n_patients": 34
+ },
+ "medsam3v1|retina|gt-whole": {
+  "gain": -1.8290961919355369,
+  "ci": [
+   -3.1410691977723815,
+   -0.7716636339727254
+  ],
+  "n_units": 48,
+  "n_patients": 34
+ }
+}

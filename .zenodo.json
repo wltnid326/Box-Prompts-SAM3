@@ -1,0 +1,10 @@
+{
+ "upload_type": "software",
+ "access_right": "open",
+ "creators": [
+  {"name": "Kim, Ji-su", "affiliation": "Gachon University"},
+  {"name": "Uhm, Kwang-Hyun", "affiliation": "Gachon University"}
+ ],
+ "description": "Code and per-case results for the paper \"When and How Should Box Prompts Be Used with Text-Prompted Medical Segmentation Models?\". Code is under the MIT License; files in results/ are under CC BY-NC-SA 4.0 (see DATA_TERMS.md); files in patches/ are under the SAM License. No images, masks, or model weights are included.",
+ "license": "MIT"
+}

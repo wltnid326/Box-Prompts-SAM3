@@ -11,6 +11,7 @@ cd code
 python check_paper_tables.py     # Table 2, gains in Tables 4, 6 and 7
 python analyze_case_gain.py      # Table 3 (by text-only Dice)
 python analyze_box_ablation.py   # confidence intervals, harm rates, gate (Tables 4-6, 8)
+python patient_ci.py             # patient-level confidence intervals (Tables 4 and 6, Section 5.3)
 python plot_box_degradation.py   # Figure 3 -> figures/
 ```
 
@@ -20,6 +21,17 @@ python plot_box_degradation.py   # Figure 3 -> figures/
 | `code/` | dataset conversion, inference, box experiments, analysis. All paths are set in `project_paths.py` or with environment variables |
 | `results/` | one JSON per run: settings, and Dice per image, finding or structure |
 | `patches/` | our changes to Medical-SAM3 (504-pixel 3D input, memory use, training fixes). Covered by the SAM License, included as `SAM_LICENSE.txt` |
+
+## Fine-tuning runs (Appendix B)
+Medical-SAM3 fine-tuned on FIVES, scored on CHASE_DB1 and STARE. The epochs were chosen on these test sets, so the values are optimistic; the paper does not use them in the main comparison.
+
+| File | Run |
+|---|---|
+| `finetune_medicalsam3_fives_ep4_nnunetbox.json` | best FIVES epoch, nnU-Net box |
+| `finetune_medicalsam3_drive_ep1_nnunetbox.json` | one further epoch on DRIVE, nnU-Net box |
+| `finetune_medicalsam3_drive_ep1_textonly.json` | same model, text only |
+
+`step1` is the detector output and `step2` the tracker output; Dice is a fraction (0-1). The zero-shot values they are compared with are in `medicalsam3_hybrid_zs_Vessel.json`.
 
 ## Rerun the experiments
 **1. Model code**
@@ -52,6 +64,10 @@ The experiment and analysis scripts were written with the help of Claude (Anthro
 - `code/`: MIT License (`LICENSE`).
 - `patches/`: changes to SAM3 code, under the SAM License (`patches/SAM_LICENSE.txt`).
 - `results/`: non-commercial research use, with the dataset terms in `DATA_TERMS.md`.
+
+## Versions
+- v1.0.1: adds `patient_ci.py` and its output, and the Appendix B fine-tuning results.
+- v1.0.0: first release.
 
 ## Citation
 The paper reference will be added when it is published.
